@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T14:49:30+08:00",
+ "generated_at": "2026-12-23T22:34:42+08:00",
  "source": {
   "name": "比率網 findrate.tw",
   "url": "https://www.findrate.tw/"
@@ -165,13 +165,91 @@
      }
     },
     {
+     "bank": "渣打銀行",
+     "bank_url": "https://www.findrate.tw/bank/23/",
+     "cash_buy": 0.201,
+     "cash_sell": 0.2082,
+     "spot_buy": 0.2025,
+     "spot_sell": 0.2067,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "每筆NT$500",
+      "notes": "",
+      "parsed": true,
+      "sell": {
+       "kind": "flat",
+       "flat_twd": 500.0,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "flat",
+       "flat_twd": 500.0,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
+     "bank": "第一銀行",
+     "bank_url": "https://www.findrate.tw/bank/26/",
+     "cash_buy": 0.201,
+     "cash_sell": 0.2084,
+     "spot_buy": 0.2027,
+     "spot_sell": 0.2067,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "每筆NT$100,非本行每筆$200",
+      "notes": "非本行每筆200",
+      "parsed": true,
+      "sell": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
+     "bank": "元大銀行",
+     "bank_url": "https://www.findrate.tw/bank/4/",
+     "cash_buy": 0.1987,
+     "cash_sell": 0.2083,
+     "spot_buy": 0.2029,
+     "spot_sell": 0.2061,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "每筆NT$100",
+      "notes": "",
+      "parsed": true,
+      "sell": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
      "bank": "彰化銀行",
      "bank_url": "https://www.findrate.tw/bank/16/",
      "cash_buy": 0.2002,
      "cash_sell": 0.2082,
      "spot_buy": 0.2027,
      "spot_sell": 0.2067,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "結購外幣現鈔免收",
       "notes": "僅結購(買外幣)方向明示免收",
@@ -193,141 +271,11 @@
     {
      "bank": "兆豐銀行",
      "bank_url": "https://www.findrate.tw/bank/5/",
-     "cash_buy": 0.1956,
-     "cash_sell": 0.2083,
-     "spot_buy": 0.2028,
-     "spot_sell": 0.2069,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "免手續費",
-      "notes": "",
-      "parsed": true,
-      "sell": {
-       "kind": "flat",
-       "flat_twd": 0.0,
-       "pct": null,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "flat",
-       "flat_twd": 0.0,
-       "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "第一銀行",
-     "bank_url": "https://www.findrate.tw/bank/26/",
-     "cash_buy": 0.2011,
-     "cash_sell": 0.2085,
-     "spot_buy": 0.2028,
-     "spot_sell": 0.2068,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "每筆NT$100,非本行每筆$200",
-      "notes": "非本行每筆200",
-      "parsed": true,
-      "sell": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "凱基銀行",
-     "bank_url": "https://www.findrate.tw/bank/33/",
-     "cash_buy": 0.2013,
-     "cash_sell": 0.2083,
-     "spot_buy": 0.2028,
-     "spot_sell": 0.2068,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "台幣總額之1%",
-      "notes": "",
-      "parsed": true,
-      "sell": {
-       "kind": "percent",
-       "flat_twd": null,
-       "pct": 0.01,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "percent",
-       "flat_twd": null,
-       "pct": 0.01,
-       "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "渣打銀行",
-     "bank_url": "https://www.findrate.tw/bank/23/",
-     "cash_buy": 0.2012,
-     "cash_sell": 0.2084,
-     "spot_buy": 0.2027,
-     "spot_sell": 0.2069,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "每筆NT$500",
-      "notes": "",
-      "parsed": true,
-      "sell": {
-       "kind": "flat",
-       "flat_twd": 500.0,
-       "pct": null,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "flat",
-       "flat_twd": 500.0,
-       "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "元大銀行",
-     "bank_url": "https://www.findrate.tw/bank/4/",
-     "cash_buy": 0.199,
-     "cash_sell": 0.2086,
-     "spot_buy": 0.2032,
-     "spot_sell": 0.2064,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "每筆NT$100",
-      "notes": "",
-      "parsed": true,
-      "sell": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "盤谷銀行",
-     "bank_url": "https://www.findrate.tw/bank/22/",
-     "cash_buy": null,
-     "cash_sell": null,
-     "spot_buy": 0.2028,
-     "spot_sell": 0.2068,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "cash_buy": 0.1954,
+     "cash_sell": 0.2081,
+     "spot_buy": 0.2026,
+     "spot_sell": 0.2067,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "免手續費",
       "notes": "",
@@ -349,11 +297,11 @@
     {
      "bank": "陽信銀行",
      "bank_url": "https://www.findrate.tw/bank/36/",
-     "cash_buy": 0.1974,
-     "cash_sell": 0.2084,
-     "spot_buy": 0.2029,
-     "spot_sell": 0.2069,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "cash_buy": 0.1972,
+     "cash_sell": 0.2082,
+     "spot_buy": 0.2027,
+     "spot_sell": 0.2067,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "每筆NT$100",
       "notes": "",
@@ -373,39 +321,13 @@
      }
     },
     {
-     "bank": "遠東商銀",
-     "bank_url": "https://www.findrate.tw/bank/34/",
-     "cash_buy": 0.2008,
-     "cash_sell": 0.2088,
-     "spot_buy": 0.204,
-     "spot_sell": 0.2055,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "總額1%,最低100",
-      "notes": "",
-      "parsed": true,
-      "sell": {
-       "kind": "percent",
-       "flat_twd": null,
-       "pct": 0.01,
-       "min_twd": 100.0
-      },
-      "buy": {
-       "kind": "percent",
-       "flat_twd": null,
-       "pct": 0.01,
-       "min_twd": 100.0
-      }
-     }
-    },
-    {
      "bank": "聯邦銀行",
      "bank_url": "https://www.findrate.tw/bank/27/",
-     "cash_buy": 0.2008,
-     "cash_sell": 0.2088,
-     "spot_buy": 0.2028,
-     "spot_sell": 0.2068,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "cash_buy": 0.2006,
+     "cash_sell": 0.2086,
+     "spot_buy": 0.2021,
+     "spot_sell": 0.2071,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "台幣總額0.7%,最低NT$100",
       "notes": "",
@@ -431,33 +353,7 @@
      "cash_sell": 0.2082,
      "spot_buy": 0.203,
      "spot_sell": 0.2067,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "每筆NT$100",
-      "notes": "",
-      "parsed": true,
-      "sell": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "台中銀行",
-     "bank_url": "https://www.findrate.tw/bank/7/",
-     "cash_buy": 0.1988,
-     "cash_sell": 0.2088,
-     "spot_buy": 0.2028,
-     "spot_sell": 0.2068,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "每筆NT$100",
       "notes": "",
@@ -483,7 +379,7 @@
      "cash_sell": 0.2093,
      "spot_buy": 0.2023,
      "spot_sell": 0.2073,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "每筆NT$100",
       "notes": "",
@@ -503,234 +399,26 @@
      }
     },
     {
-     "bank": "台新銀行",
-     "bank_url": "https://www.findrate.tw/bank/9/",
-     "cash_buy": 0.2008,
-     "cash_sell": 0.2088,
-     "spot_buy": 0.2028,
-     "spot_sell": 0.2063,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "有賬戶免手續費",
-      "notes": "",
-      "parsed": false,
-      "sell": {
-       "kind": "unknown",
-       "flat_twd": null,
-       "pct": null,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "unknown",
-       "flat_twd": null,
-       "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "高雄銀行",
-     "bank_url": "https://www.findrate.tw/bank/37/",
-     "cash_buy": 0.2014,
-     "cash_sell": 0.2084,
-     "spot_buy": 0.2029,
-     "spot_sell": 0.2069,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "每筆NT$100",
-      "notes": "",
-      "parsed": true,
-      "sell": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "郵局",
-     "bank_url": "https://www.findrate.tw/bank/35/",
-     "cash_buy": 0.1951,
-     "cash_sell": 0.2088,
-     "spot_buy": null,
-     "spot_sell": null,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "免手續費",
-      "notes": "",
-      "parsed": true,
-      "sell": {
-       "kind": "flat",
-       "flat_twd": 0.0,
-       "pct": null,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "flat",
-       "flat_twd": 0.0,
-       "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "匯豐銀行",
-     "bank_url": "https://www.findrate.tw/bank/6/",
-     "cash_buy": 0.19903,
-     "cash_sell": 0.21046,
-     "spot_buy": 0.20303,
-     "spot_sell": 0.20646,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "台幣總額之0.5%",
-      "notes": "",
-      "parsed": true,
-      "sell": {
-       "kind": "percent",
-       "flat_twd": null,
-       "pct": 0.005,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "percent",
-       "flat_twd": null,
-       "pct": 0.005,
-       "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "板信銀行",
-     "bank_url": "https://www.findrate.tw/bank/20/",
-     "cash_buy": 0.1958,
-     "cash_sell": 0.2087,
-     "spot_buy": 0.2028,
-     "spot_sell": 0.2068,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "台幣總額0.5%,最低NT$100",
-      "notes": "",
-      "parsed": true,
-      "sell": {
-       "kind": "percent",
-       "flat_twd": null,
-       "pct": 0.005,
-       "min_twd": 100.0
-      },
-      "buy": {
-       "kind": "percent",
-       "flat_twd": null,
-       "pct": 0.005,
-       "min_twd": 100.0
-      }
-     }
-    },
-    {
-     "bank": "新光銀行",
-     "bank_url": "https://www.findrate.tw/bank/17/",
-     "cash_buy": 0.1978,
-     "cash_sell": 0.2084,
-     "spot_buy": 0.2028,
-     "spot_sell": 0.2068,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "每筆NT$100",
-      "notes": "",
-      "parsed": true,
-      "sell": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "土地銀行",
-     "bank_url": "https://www.findrate.tw/bank/12/",
-     "cash_buy": 0.1973,
-     "cash_sell": 0.209,
-     "spot_buy": 0.2029,
-     "spot_sell": 0.2069,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "免手續費",
-      "notes": "",
-      "parsed": true,
-      "sell": {
-       "kind": "flat",
-       "flat_twd": 0.0,
-       "pct": null,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "flat",
-       "flat_twd": 0.0,
-       "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "富邦銀行",
-     "bank_url": "https://www.findrate.tw/bank/8/",
-     "cash_buy": 0.2003,
-     "cash_sell": 0.2093,
-     "spot_buy": 0.203,
-     "spot_sell": 0.2066,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "總額0.135%,最低NT$100（J卡8折優惠）",
-      "notes": "J卡8折優惠",
-      "parsed": true,
-      "sell": {
-       "kind": "percent",
-       "flat_twd": null,
-       "pct": 0.00135,
-       "min_twd": 100.0
-      },
-      "buy": {
-       "kind": "percent",
-       "flat_twd": null,
-       "pct": 0.00135,
-       "min_twd": 100.0
-      }
-     }
-    },
-    {
-     "bank": "台新Richart",
-     "bank_url": "https://www.findrate.tw/bank/41/",
+     "bank": "盤谷銀行",
+     "bank_url": "https://www.findrate.tw/bank/22/",
      "cash_buy": null,
      "cash_sell": null,
-     "spot_buy": 0.2035,
-     "spot_sell": 0.2056,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "spot_buy": 0.2028,
+     "spot_sell": 0.2068,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
-      "raw": "每筆NT$100",
+      "raw": "免手續費",
       "notes": "",
       "parsed": true,
       "sell": {
        "kind": "flat",
-       "flat_twd": 100.0,
+       "flat_twd": 0.0,
        "pct": null,
        "min_twd": null
       },
       "buy": {
        "kind": "flat",
-       "flat_twd": 100.0,
+       "flat_twd": 0.0,
        "pct": null,
        "min_twd": null
       }
@@ -739,11 +427,11 @@
     {
      "bank": "星展銀行",
      "bank_url": "https://www.findrate.tw/bank/19/",
-     "cash_buy": 0.2016,
-     "cash_sell": 0.2079,
-     "spot_buy": 0.203,
-     "spot_sell": 0.2066,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "cash_buy": 0.201,
+     "cash_sell": 0.208,
+     "spot_buy": 0.2024,
+     "spot_sell": 0.2067,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "總額1%,最低NT$100",
       "notes": "",
@@ -763,13 +451,351 @@
      }
     },
     {
+     "bank": "富邦銀行",
+     "bank_url": "https://www.findrate.tw/bank/8/",
+     "cash_buy": 0.1993,
+     "cash_sell": 0.2097,
+     "spot_buy": 0.202,
+     "spot_sell": 0.207,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "總額0.135%,最低NT$100（J卡8折優惠）",
+      "notes": "J卡8折優惠",
+      "parsed": true,
+      "sell": {
+       "kind": "percent",
+       "flat_twd": null,
+       "pct": 0.00135,
+       "min_twd": 100.0
+      },
+      "buy": {
+       "kind": "percent",
+       "flat_twd": null,
+       "pct": 0.00135,
+       "min_twd": 100.0
+      }
+     }
+    },
+    {
+     "bank": "遠東商銀",
+     "bank_url": "https://www.findrate.tw/bank/34/",
+     "cash_buy": 0.2006,
+     "cash_sell": 0.2086,
+     "spot_buy": 0.2038,
+     "spot_sell": 0.2054,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "總額1%,最低100",
+      "notes": "",
+      "parsed": true,
+      "sell": {
+       "kind": "percent",
+       "flat_twd": null,
+       "pct": 0.01,
+       "min_twd": 100.0
+      },
+      "buy": {
+       "kind": "percent",
+       "flat_twd": null,
+       "pct": 0.01,
+       "min_twd": 100.0
+      }
+     }
+    },
+    {
+     "bank": "匯豐銀行",
+     "bank_url": "https://www.findrate.tw/bank/6/",
+     "cash_buy": 0.19902,
+     "cash_sell": 0.21046,
+     "spot_buy": 0.20302,
+     "spot_sell": 0.20646,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "台幣總額之0.5%",
+      "notes": "",
+      "parsed": true,
+      "sell": {
+       "kind": "percent",
+       "flat_twd": null,
+       "pct": 0.005,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "percent",
+       "flat_twd": null,
+       "pct": 0.005,
+       "min_twd": null
+      }
+     }
+    },
+    {
+     "bank": "凱基銀行",
+     "bank_url": "https://www.findrate.tw/bank/33/",
+     "cash_buy": 0.2013,
+     "cash_sell": 0.2083,
+     "spot_buy": 0.2028,
+     "spot_sell": 0.2068,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "台幣總額之1%",
+      "notes": "",
+      "parsed": true,
+      "sell": {
+       "kind": "percent",
+       "flat_twd": null,
+       "pct": 0.01,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "percent",
+       "flat_twd": null,
+       "pct": 0.01,
+       "min_twd": null
+      }
+     }
+    },
+    {
+     "bank": "郵局",
+     "bank_url": "https://www.findrate.tw/bank/35/",
+     "cash_buy": 0.195,
+     "cash_sell": 0.2087,
+     "spot_buy": null,
+     "spot_sell": null,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "免手續費",
+      "notes": "",
+      "parsed": true,
+      "sell": {
+       "kind": "flat",
+       "flat_twd": 0.0,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "flat",
+       "flat_twd": 0.0,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
+     "bank": "台新銀行",
+     "bank_url": "https://www.findrate.tw/bank/9/",
+     "cash_buy": 0.2005,
+     "cash_sell": 0.2085,
+     "spot_buy": 0.2025,
+     "spot_sell": 0.206,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "有賬戶免手續費",
+      "notes": "",
+      "parsed": false,
+      "sell": {
+       "kind": "unknown",
+       "flat_twd": null,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "unknown",
+       "flat_twd": null,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
+     "bank": "土地銀行",
+     "bank_url": "https://www.findrate.tw/bank/12/",
+     "cash_buy": 0.1971,
+     "cash_sell": 0.2088,
+     "spot_buy": 0.202,
+     "spot_sell": 0.2071,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "免手續費",
+      "notes": "",
+      "parsed": true,
+      "sell": {
+       "kind": "flat",
+       "flat_twd": 0.0,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "flat",
+       "flat_twd": 0.0,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
+     "bank": "新光銀行",
+     "bank_url": "https://www.findrate.tw/bank/17/",
+     "cash_buy": 0.1977,
+     "cash_sell": 0.2083,
+     "spot_buy": 0.2027,
+     "spot_sell": 0.2067,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "每筆NT$100",
+      "notes": "",
+      "parsed": true,
+      "sell": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
+     "bank": "台中銀行",
+     "bank_url": "https://www.findrate.tw/bank/7/",
+     "cash_buy": 0.1987,
+     "cash_sell": 0.2087,
+     "spot_buy": 0.2025,
+     "spot_sell": 0.2065,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "每筆NT$100",
+      "notes": "",
+      "parsed": true,
+      "sell": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
+     "bank": "台新Richart",
+     "bank_url": "https://www.findrate.tw/bank/41/",
+     "cash_buy": null,
+     "cash_sell": null,
+     "spot_buy": 0.2032,
+     "spot_sell": 0.2053,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "每筆NT$100",
+      "notes": "",
+      "parsed": true,
+      "sell": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
+     "bank": "板信銀行",
+     "bank_url": "https://www.findrate.tw/bank/20/",
+     "cash_buy": 0.1957,
+     "cash_sell": 0.2086,
+     "spot_buy": 0.2027,
+     "spot_sell": 0.2067,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "台幣總額0.5%,最低NT$100",
+      "notes": "",
+      "parsed": true,
+      "sell": {
+       "kind": "percent",
+       "flat_twd": null,
+       "pct": 0.005,
+       "min_twd": 100.0
+      },
+      "buy": {
+       "kind": "percent",
+       "flat_twd": null,
+       "pct": 0.005,
+       "min_twd": 100.0
+      }
+     }
+    },
+    {
+     "bank": "玉山銀行",
+     "bank_url": "https://www.findrate.tw/bank/25/",
+     "cash_buy": 0.2016,
+     "cash_sell": 0.2086,
+     "spot_buy": 0.2026,
+     "spot_sell": 0.2066,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "每筆NT$100 ATM免收",
+      "notes": "ATM免收",
+      "parsed": true,
+      "sell": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
+     "bank": "高雄銀行",
+     "bank_url": "https://www.findrate.tw/bank/37/",
+     "cash_buy": 0.2014,
+     "cash_sell": 0.2084,
+     "spot_buy": 0.2029,
+     "spot_sell": 0.2069,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "每筆NT$100",
+      "notes": "",
+      "parsed": true,
+      "sell": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
      "bank": "臺灣企銀",
      "bank_url": "https://www.findrate.tw/bank/28/",
-     "cash_buy": 0.2011,
-     "cash_sell": 0.2091,
-     "spot_buy": 0.2031,
-     "spot_sell": 0.2071,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "cash_buy": 0.2007,
+     "cash_sell": 0.2087,
+     "spot_buy": 0.2027,
+     "spot_sell": 0.2067,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "總額0.7%,最低NT$100",
       "notes": "",
@@ -789,39 +815,13 @@
      }
     },
     {
-     "bank": "安泰銀行",
-     "bank_url": "https://www.findrate.tw/bank/15/",
-     "cash_buy": 0.1957,
-     "cash_sell": 0.2083,
-     "spot_buy": 0.2028,
-     "spot_sell": 0.2068,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "非本行每筆NT100",
-      "notes": "非本行客戶費率;本行客戶請洽銀行",
-      "parsed": true,
-      "sell": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
      "bank": "合作金庫",
      "bank_url": "https://www.findrate.tw/bank/10/",
-     "cash_buy": 0.1959,
-     "cash_sell": 0.2085,
-     "spot_buy": 0.203,
-     "spot_sell": 0.207,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "cash_buy": 0.1946,
+     "cash_sell": 0.2092,
+     "spot_buy": 0.2017,
+     "spot_sell": 0.2077,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "每筆NT$100,有開戶免收",
       "notes": "有開戶免收",
@@ -841,16 +841,16 @@
      }
     },
     {
-     "bank": "玉山銀行",
-     "bank_url": "https://www.findrate.tw/bank/25/",
-     "cash_buy": 0.2019,
-     "cash_sell": 0.2089,
-     "spot_buy": 0.2029,
-     "spot_sell": 0.2069,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "bank": "安泰銀行",
+     "bank_url": "https://www.findrate.tw/bank/15/",
+     "cash_buy": 0.1955,
+     "cash_sell": 0.2081,
+     "spot_buy": 0.2026,
+     "spot_sell": 0.2066,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
-      "raw": "每筆NT$100 ATM免收",
-      "notes": "ATM免收",
+      "raw": "非本行每筆NT100",
+      "notes": "非本行客戶費率;本行客戶請洽銀行",
       "parsed": true,
       "sell": {
        "kind": "flat",
@@ -871,9 +871,9 @@
      "bank_url": "https://www.findrate.tw/bank/39/",
      "cash_buy": 0.2008,
      "cash_sell": 0.2088,
-     "spot_buy": 0.2037,
-     "spot_sell": 0.2059,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "spot_buy": 0.2026,
+     "spot_sell": 0.2066,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "最低NT$100",
       "notes": "",
@@ -899,7 +899,7 @@
      "cash_sell": 0.2096,
      "spot_buy": 0.2028,
      "spot_sell": 0.2068,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "總額0.6%",
       "notes": "",
@@ -1080,13 +1080,91 @@
      }
     },
     {
+     "bank": "渣打銀行",
+     "bank_url": "https://www.findrate.tw/bank/23/",
+     "cash_buy": 32.85,
+     "cash_sell": 33.358,
+     "spot_buy": 33.05,
+     "spot_sell": 33.158,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "每筆NT$500",
+      "notes": "",
+      "parsed": true,
+      "sell": {
+       "kind": "flat",
+       "flat_twd": 500.0,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "flat",
+       "flat_twd": 500.0,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
+     "bank": "第一銀行",
+     "bank_url": "https://www.findrate.tw/bank/26/",
+     "cash_buy": 32.843,
+     "cash_sell": 33.358,
+     "spot_buy": 33.05,
+     "spot_sell": 33.15,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "每筆NT$100,非本行每筆$200",
+      "notes": "非本行每筆200",
+      "parsed": true,
+      "sell": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
+     "bank": "元大銀行",
+     "bank_url": "https://www.findrate.tw/bank/4/",
+     "cash_buy": 32.778,
+     "cash_sell": 33.392,
+     "spot_buy": 33.028,
+     "spot_sell": 33.164,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "每筆NT$100",
+      "notes": "",
+      "parsed": true,
+      "sell": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
      "bank": "彰化銀行",
      "bank_url": "https://www.findrate.tw/bank/16/",
-     "cash_buy": 32.801,
-     "cash_sell": 33.371,
-     "spot_buy": 33.051,
-     "spot_sell": 33.151,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "cash_buy": 32.809,
+     "cash_sell": 33.379,
+     "spot_buy": 33.059,
+     "spot_sell": 33.159,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "結購外幣現鈔免收",
       "notes": "僅結購(買外幣)方向明示免收",
@@ -1112,7 +1190,7 @@
      "cash_sell": 33.37,
      "spot_buy": 33.04,
      "spot_sell": 33.14,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "免手續費",
       "notes": "",
@@ -1132,16 +1210,16 @@
      }
     },
     {
-     "bank": "第一銀行",
-     "bank_url": "https://www.findrate.tw/bank/26/",
-     "cash_buy": 32.844,
-     "cash_sell": 33.359,
-     "spot_buy": 33.051,
-     "spot_sell": 33.151,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "bank": "陽信銀行",
+     "bank_url": "https://www.findrate.tw/bank/36/",
+     "cash_buy": 32.806,
+     "cash_sell": 33.376,
+     "spot_buy": 33.056,
+     "spot_sell": 33.156,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
-      "raw": "每筆NT$100,非本行每筆$200",
-      "notes": "非本行每筆200",
+      "raw": "每筆NT$100",
+      "notes": "",
       "parsed": true,
       "sell": {
        "kind": "flat",
@@ -1158,65 +1236,65 @@
      }
     },
     {
-     "bank": "凱基銀行",
-     "bank_url": "https://www.findrate.tw/bank/33/",
-     "cash_buy": 32.859,
-     "cash_sell": 33.309,
-     "spot_buy": 33.059,
-     "spot_sell": 33.159,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "bank": "聯邦銀行",
+     "bank_url": "https://www.findrate.tw/bank/27/",
+     "cash_buy": 32.89,
+     "cash_sell": 33.35,
+     "spot_buy": 33.03,
+     "spot_sell": 33.21,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
-      "raw": "台幣總額之1%",
+      "raw": "台幣總額0.7%,最低NT$100",
       "notes": "",
       "parsed": true,
       "sell": {
        "kind": "percent",
        "flat_twd": null,
-       "pct": 0.01,
-       "min_twd": null
+       "pct": 0.006999999999999999,
+       "min_twd": 100.0
       },
       "buy": {
        "kind": "percent",
        "flat_twd": null,
-       "pct": 0.01,
-       "min_twd": null
+       "pct": 0.006999999999999999,
+       "min_twd": 100.0
       }
      }
     },
     {
-     "bank": "渣打銀行",
-     "bank_url": "https://www.findrate.tw/bank/23/",
-     "cash_buy": 32.847,
-     "cash_sell": 33.355,
-     "spot_buy": 33.047,
-     "spot_sell": 33.155,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "bank": "永豐銀行",
+     "bank_url": "https://www.findrate.tw/bank/21/",
+     "cash_buy": 32.863,
+     "cash_sell": 33.375,
+     "spot_buy": 33.063,
+     "spot_sell": 33.175,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
-      "raw": "每筆NT$500",
+      "raw": "每筆NT$100",
       "notes": "",
       "parsed": true,
       "sell": {
        "kind": "flat",
-       "flat_twd": 500.0,
+       "flat_twd": 100.0,
        "pct": null,
        "min_twd": null
       },
       "buy": {
        "kind": "flat",
-       "flat_twd": 500.0,
+       "flat_twd": 100.0,
        "pct": null,
        "min_twd": null
       }
      }
     },
     {
-     "bank": "元大銀行",
-     "bank_url": "https://www.findrate.tw/bank/4/",
-     "cash_buy": 32.8,
-     "cash_sell": 33.378,
-     "spot_buy": 33.05,
-     "spot_sell": 33.15,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "bank": "瑞興銀行",
+     "bank_url": "https://www.findrate.tw/bank/38/",
+     "cash_buy": 32.864,
+     "cash_sell": 33.364,
+     "spot_buy": 33.064,
+     "spot_sell": 33.164,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "每筆NT$100",
       "notes": "",
@@ -1242,7 +1320,7 @@
      "cash_sell": 33.36,
      "spot_buy": 33.05,
      "spot_sell": 33.17,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "免手續費",
       "notes": "",
@@ -1262,39 +1340,65 @@
      }
     },
     {
-     "bank": "陽信銀行",
-     "bank_url": "https://www.findrate.tw/bank/36/",
-     "cash_buy": 32.8,
-     "cash_sell": 33.37,
-     "spot_buy": 33.05,
-     "spot_sell": 33.15,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "bank": "星展銀行",
+     "bank_url": "https://www.findrate.tw/bank/19/",
+     "cash_buy": 32.801,
+     "cash_sell": 33.407,
+     "spot_buy": 33.014,
+     "spot_sell": 33.221,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
-      "raw": "每筆NT$100",
+      "raw": "總額1%,最低NT$100",
       "notes": "",
       "parsed": true,
       "sell": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
+       "kind": "percent",
+       "flat_twd": null,
+       "pct": 0.01,
+       "min_twd": 100.0
       },
       "buy": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
+       "kind": "percent",
+       "flat_twd": null,
+       "pct": 0.01,
+       "min_twd": 100.0
+      }
+     }
+    },
+    {
+     "bank": "富邦銀行",
+     "bank_url": "https://www.findrate.tw/bank/8/",
+     "cash_buy": 32.7685,
+     "cash_sell": 33.4105,
+     "spot_buy": 33.0305,
+     "spot_sell": 33.1905,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "總額0.135%,最低NT$100（J卡8折優惠）",
+      "notes": "J卡8折優惠",
+      "parsed": true,
+      "sell": {
+       "kind": "percent",
+       "flat_twd": null,
+       "pct": 0.00135,
+       "min_twd": 100.0
+      },
+      "buy": {
+       "kind": "percent",
+       "flat_twd": null,
+       "pct": 0.00135,
+       "min_twd": 100.0
       }
      }
     },
     {
      "bank": "遠東商銀",
      "bank_url": "https://www.findrate.tw/bank/34/",
-     "cash_buy": 32.811,
-     "cash_sell": 33.311,
-     "spot_buy": 33.061,
-     "spot_sell": 33.161,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "cash_buy": 32.796,
+     "cash_sell": 33.296,
+     "spot_buy": 33.046,
+     "spot_sell": 33.146,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "總額1%,最低100",
       "notes": "",
@@ -1314,39 +1418,143 @@
      }
     },
     {
-     "bank": "聯邦銀行",
-     "bank_url": "https://www.findrate.tw/bank/27/",
-     "cash_buy": 32.87,
-     "cash_sell": 33.33,
-     "spot_buy": 33.05,
-     "spot_sell": 33.15,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "bank": "匯豐銀行",
+     "bank_url": "https://www.findrate.tw/bank/6/",
+     "cash_buy": 32.807,
+     "cash_sell": 33.407,
+     "spot_buy": 33.057,
+     "spot_sell": 33.157,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
-      "raw": "台幣總額0.7%,最低NT$100",
+      "raw": "台幣總額之0.5%",
       "notes": "",
       "parsed": true,
       "sell": {
        "kind": "percent",
        "flat_twd": null,
-       "pct": 0.006999999999999999,
-       "min_twd": 100.0
+       "pct": 0.005,
+       "min_twd": null
       },
       "buy": {
        "kind": "percent",
        "flat_twd": null,
-       "pct": 0.006999999999999999,
-       "min_twd": 100.0
+       "pct": 0.005,
+       "min_twd": null
       }
      }
     },
     {
-     "bank": "永豐銀行",
-     "bank_url": "https://www.findrate.tw/bank/21/",
-     "cash_buy": 32.855,
-     "cash_sell": 33.364,
-     "spot_buy": 33.055,
+     "bank": "凱基銀行",
+     "bank_url": "https://www.findrate.tw/bank/33/",
+     "cash_buy": 32.867,
+     "cash_sell": 33.317,
+     "spot_buy": 33.067,
+     "spot_sell": 33.167,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "台幣總額之1%",
+      "notes": "",
+      "parsed": true,
+      "sell": {
+       "kind": "percent",
+       "flat_twd": null,
+       "pct": 0.01,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "percent",
+       "flat_twd": null,
+       "pct": 0.01,
+       "min_twd": null
+      }
+     }
+    },
+    {
+     "bank": "郵局",
+     "bank_url": "https://www.findrate.tw/bank/35/",
+     "cash_buy": 32.62,
+     "cash_sell": 33.375,
+     "spot_buy": 33.04,
+     "spot_sell": 33.14,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "免手續費",
+      "notes": "",
+      "parsed": true,
+      "sell": {
+       "kind": "flat",
+       "flat_twd": 0.0,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "flat",
+       "flat_twd": 0.0,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
+     "bank": "台新銀行",
+     "bank_url": "https://www.findrate.tw/bank/9/",
+     "cash_buy": 32.862,
+     "cash_sell": 33.339,
+     "spot_buy": 33.064,
      "spot_sell": 33.164,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "有賬戶免手續費",
+      "notes": "",
+      "parsed": false,
+      "sell": {
+       "kind": "unknown",
+       "flat_twd": null,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "unknown",
+       "flat_twd": null,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
+     "bank": "土地銀行",
+     "bank_url": "https://www.findrate.tw/bank/12/",
+     "cash_buy": 32.679,
+     "cash_sell": 33.389,
+     "spot_buy": 33.029,
+     "spot_sell": 33.179,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "免手續費",
+      "notes": "",
+      "parsed": true,
+      "sell": {
+       "kind": "flat",
+       "flat_twd": 0.0,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "flat",
+       "flat_twd": 0.0,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
+     "bank": "新光銀行",
+     "bank_url": "https://www.findrate.tw/bank/17/",
+     "cash_buy": 32.754,
+     "cash_sell": 33.374,
+     "spot_buy": 33.054,
+     "spot_sell": 33.154,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "每筆NT$100",
       "notes": "",
@@ -1368,11 +1576,11 @@
     {
      "bank": "台中銀行",
      "bank_url": "https://www.findrate.tw/bank/7/",
-     "cash_buy": 32.8,
-     "cash_sell": 33.35,
-     "spot_buy": 33.05,
-     "spot_sell": 33.15,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "cash_buy": 32.804,
+     "cash_sell": 33.354,
+     "spot_buy": 33.054,
+     "spot_sell": 33.154,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "每筆NT$100",
       "notes": "",
@@ -1392,13 +1600,13 @@
      }
     },
     {
-     "bank": "瑞興銀行",
-     "bank_url": "https://www.findrate.tw/bank/38/",
-     "cash_buy": 32.847,
-     "cash_sell": 33.347,
-     "spot_buy": 33.047,
-     "spot_sell": 33.147,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "bank": "台新Richart",
+     "bank_url": "https://www.findrate.tw/bank/41/",
+     "cash_buy": null,
+     "cash_sell": null,
+     "spot_buy": 33.094,
+     "spot_sell": 33.134,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "每筆NT$100",
       "notes": "",
@@ -1413,110 +1621,6 @@
        "kind": "flat",
        "flat_twd": 100.0,
        "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "台新銀行",
-     "bank_url": "https://www.findrate.tw/bank/9/",
-     "cash_buy": 32.859,
-     "cash_sell": 33.336,
-     "spot_buy": 33.061,
-     "spot_sell": 33.161,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "有賬戶免手續費",
-      "notes": "",
-      "parsed": false,
-      "sell": {
-       "kind": "unknown",
-       "flat_twd": null,
-       "pct": null,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "unknown",
-       "flat_twd": null,
-       "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "高雄銀行",
-     "bank_url": "https://www.findrate.tw/bank/37/",
-     "cash_buy": 32.9,
-     "cash_sell": 33.3,
-     "spot_buy": 33.05,
-     "spot_sell": 33.15,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "每筆NT$100",
-      "notes": "",
-      "parsed": true,
-      "sell": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "郵局",
-     "bank_url": "https://www.findrate.tw/bank/35/",
-     "cash_buy": 32.62,
-     "cash_sell": 33.375,
-     "spot_buy": 33.04,
-     "spot_sell": 33.14,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "免手續費",
-      "notes": "",
-      "parsed": true,
-      "sell": {
-       "kind": "flat",
-       "flat_twd": 0.0,
-       "pct": null,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "flat",
-       "flat_twd": 0.0,
-       "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "匯豐銀行",
-     "bank_url": "https://www.findrate.tw/bank/6/",
-     "cash_buy": 32.7965,
-     "cash_sell": 33.3965,
-     "spot_buy": 33.0465,
-     "spot_sell": 33.1465,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "台幣總額之0.5%",
-      "notes": "",
-      "parsed": true,
-      "sell": {
-       "kind": "percent",
-       "flat_twd": null,
-       "pct": 0.005,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "percent",
-       "flat_twd": null,
-       "pct": 0.005,
        "min_twd": null
       }
      }
@@ -1524,11 +1628,11 @@
     {
      "bank": "板信銀行",
      "bank_url": "https://www.findrate.tw/bank/20/",
-     "cash_buy": 32.701,
-     "cash_sell": 33.351,
-     "spot_buy": 33.051,
-     "spot_sell": 33.151,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "cash_buy": 32.704,
+     "cash_sell": 33.354,
+     "spot_buy": 33.054,
+     "spot_sell": 33.154,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "台幣總額0.5%,最低NT$100",
       "notes": "",
@@ -1548,13 +1652,39 @@
      }
     },
     {
-     "bank": "新光銀行",
-     "bank_url": "https://www.findrate.tw/bank/17/",
-     "cash_buy": 32.748,
-     "cash_sell": 33.368,
-     "spot_buy": 33.048,
-     "spot_sell": 33.148,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "bank": "玉山銀行",
+     "bank_url": "https://www.findrate.tw/bank/25/",
+     "cash_buy": 32.8,
+     "cash_sell": 33.35,
+     "spot_buy": 33.05,
+     "spot_sell": 33.15,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "每筆NT$100 ATM免收",
+      "notes": "ATM免收",
+      "parsed": true,
+      "sell": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
+     "bank": "高雄銀行",
+     "bank_url": "https://www.findrate.tw/bank/37/",
+     "cash_buy": 32.91,
+     "cash_sell": 33.31,
+     "spot_buy": 33.06,
+     "spot_sell": 33.16,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "每筆NT$100",
       "notes": "",
@@ -1570,121 +1700,17 @@
        "flat_twd": 100.0,
        "pct": null,
        "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "土地銀行",
-     "bank_url": "https://www.findrate.tw/bank/12/",
-     "cash_buy": 32.671,
-     "cash_sell": 33.381,
-     "spot_buy": 33.051,
-     "spot_sell": 33.151,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "免手續費",
-      "notes": "",
-      "parsed": true,
-      "sell": {
-       "kind": "flat",
-       "flat_twd": 0.0,
-       "pct": null,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "flat",
-       "flat_twd": 0.0,
-       "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "富邦銀行",
-     "bank_url": "https://www.findrate.tw/bank/8/",
-     "cash_buy": 32.793,
-     "cash_sell": 33.375,
-     "spot_buy": 33.055,
-     "spot_sell": 33.155,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "總額0.135%,最低NT$100（J卡8折優惠）",
-      "notes": "J卡8折優惠",
-      "parsed": true,
-      "sell": {
-       "kind": "percent",
-       "flat_twd": null,
-       "pct": 0.00135,
-       "min_twd": 100.0
-      },
-      "buy": {
-       "kind": "percent",
-       "flat_twd": null,
-       "pct": 0.00135,
-       "min_twd": 100.0
-      }
-     }
-    },
-    {
-     "bank": "台新Richart",
-     "bank_url": "https://www.findrate.tw/bank/41/",
-     "cash_buy": null,
-     "cash_sell": null,
-     "spot_buy": 33.091,
-     "spot_sell": 33.131,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "每筆NT$100",
-      "notes": "",
-      "parsed": true,
-      "sell": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "星展銀行",
-     "bank_url": "https://www.findrate.tw/bank/19/",
-     "cash_buy": 32.848,
-     "cash_sell": 33.347,
-     "spot_buy": 33.061,
-     "spot_sell": 33.161,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "總額1%,最低NT$100",
-      "notes": "",
-      "parsed": true,
-      "sell": {
-       "kind": "percent",
-       "flat_twd": null,
-       "pct": 0.01,
-       "min_twd": 100.0
-      },
-      "buy": {
-       "kind": "percent",
-       "flat_twd": null,
-       "pct": 0.01,
-       "min_twd": 100.0
       }
      }
     },
     {
      "bank": "臺灣企銀",
      "bank_url": "https://www.findrate.tw/bank/28/",
-     "cash_buy": 32.935,
-     "cash_sell": 33.335,
-     "spot_buy": 33.085,
-     "spot_sell": 33.185,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "cash_buy": 32.905,
+     "cash_sell": 33.305,
+     "spot_buy": 33.055,
+     "spot_sell": 33.155,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "總額0.7%,最低NT$100",
       "notes": "",
@@ -1704,39 +1730,13 @@
      }
     },
     {
-     "bank": "安泰銀行",
-     "bank_url": "https://www.findrate.tw/bank/15/",
-     "cash_buy": 32.73,
-     "cash_sell": 33.37,
-     "spot_buy": 33.05,
-     "spot_sell": 33.15,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "非本行每筆NT100",
-      "notes": "非本行客戶費率;本行客戶請洽銀行",
-      "parsed": true,
-      "sell": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
      "bank": "合作金庫",
      "bank_url": "https://www.findrate.tw/bank/10/",
-     "cash_buy": 32.732,
-     "cash_sell": 33.37,
-     "spot_buy": 33.047,
-     "spot_sell": 33.147,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "cash_buy": 32.695,
+     "cash_sell": 33.393,
+     "spot_buy": 33.01,
+     "spot_sell": 33.17,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "每筆NT$100,有開戶免收",
       "notes": "有開戶免收",
@@ -1756,16 +1756,16 @@
      }
     },
     {
-     "bank": "玉山銀行",
-     "bank_url": "https://www.findrate.tw/bank/25/",
-     "cash_buy": 32.8,
-     "cash_sell": 33.35,
+     "bank": "安泰銀行",
+     "bank_url": "https://www.findrate.tw/bank/15/",
+     "cash_buy": 32.73,
+     "cash_sell": 33.37,
      "spot_buy": 33.05,
      "spot_sell": 33.15,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
-      "raw": "每筆NT$100 ATM免收",
-      "notes": "ATM免收",
+      "raw": "非本行每筆NT100",
+      "notes": "非本行客戶費率;本行客戶請洽銀行",
       "parsed": true,
       "sell": {
        "kind": "flat",
@@ -1788,7 +1788,7 @@
      "cash_sell": 33.377,
      "spot_buy": 33.057,
      "spot_sell": 33.157,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "最低NT$100",
       "notes": "",
@@ -1810,11 +1810,11 @@
     {
      "bank": "京城銀行",
      "bank_url": "https://www.findrate.tw/bank/3/",
-     "cash_buy": 32.678,
-     "cash_sell": 33.368,
-     "spot_buy": 33.048,
-     "spot_sell": 33.148,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "cash_buy": 32.689,
+     "cash_sell": 33.379,
+     "spot_buy": 33.059,
+     "spot_sell": 33.159,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "總額0.6%",
       "notes": "",
@@ -1917,39 +1917,13 @@
      }
     },
     {
-     "bank": "兆豐銀行",
-     "bank_url": "https://www.findrate.tw/bank/5/",
-     "cash_buy": 0.023,
-     "cash_sell": 0.0267,
-     "spot_buy": null,
-     "spot_sell": null,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "免手續費",
-      "notes": "",
-      "parsed": true,
-      "sell": {
-       "kind": "flat",
-       "flat_twd": 0.0,
-       "pct": null,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "flat",
-       "flat_twd": 0.0,
-       "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
      "bank": "元大銀行",
      "bank_url": "https://www.findrate.tw/bank/4/",
      "cash_buy": 0.0232,
      "cash_sell": 0.0262,
      "spot_buy": null,
      "spot_sell": null,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "每筆NT$100",
       "notes": "",
@@ -1969,13 +1943,39 @@
      }
     },
     {
+     "bank": "兆豐銀行",
+     "bank_url": "https://www.findrate.tw/bank/5/",
+     "cash_buy": 0.023,
+     "cash_sell": 0.0267,
+     "spot_buy": null,
+     "spot_sell": null,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "免手續費",
+      "notes": "",
+      "parsed": true,
+      "sell": {
+       "kind": "flat",
+       "flat_twd": 0.0,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "flat",
+       "flat_twd": 0.0,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
      "bank": "高雄銀行",
      "bank_url": "https://www.findrate.tw/bank/37/",
      "cash_buy": 0.0229,
      "cash_sell": 0.0269,
      "spot_buy": null,
      "spot_sell": null,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "每筆NT$100",
       "notes": "",
@@ -2156,13 +2156,91 @@
      }
     },
     {
-     "bank": "彰化銀行",
-     "bank_url": "https://www.findrate.tw/bank/16/",
+     "bank": "渣打銀行",
+     "bank_url": "https://www.findrate.tw/bank/23/",
+     "cash_buy": 34.877,
+     "cash_sell": 35.853,
+     "spot_buy": 35.164,
+     "spot_sell": 35.566,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "每筆NT$500",
+      "notes": "",
+      "parsed": true,
+      "sell": {
+       "kind": "flat",
+       "flat_twd": 500.0,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "flat",
+       "flat_twd": 500.0,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
+     "bank": "第一銀行",
+     "bank_url": "https://www.findrate.tw/bank/26/",
+     "cash_buy": 34.851,
+     "cash_sell": 35.857,
+     "spot_buy": 35.154,
+     "spot_sell": 35.554,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "每筆NT$100,非本行每筆$200",
+      "notes": "非本行每筆200",
+      "parsed": true,
+      "sell": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
+     "bank": "元大銀行",
+     "bank_url": "https://www.findrate.tw/bank/4/",
      "cash_buy": 34.74,
      "cash_sell": 35.84,
      "spot_buy": 35.14,
-     "spot_sell": 35.54,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "spot_sell": 35.46,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "每筆NT$100",
+      "notes": "",
+      "parsed": true,
+      "sell": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
+     "bank": "彰化銀行",
+     "bank_url": "https://www.findrate.tw/bank/16/",
+     "cash_buy": 34.747,
+     "cash_sell": 35.847,
+     "spot_buy": 35.147,
+     "spot_sell": 35.547,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "結購外幣現鈔免收",
       "notes": "僅結購(買外幣)方向明示免收",
@@ -2184,11 +2262,11 @@
     {
      "bank": "兆豐銀行",
      "bank_url": "https://www.findrate.tw/bank/5/",
-     "cash_buy": 34.52,
-     "cash_sell": 35.86,
-     "spot_buy": 35.14,
-     "spot_sell": 35.54,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "cash_buy": 34.5,
+     "cash_sell": 35.84,
+     "spot_buy": 35.12,
+     "spot_sell": 35.52,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "免手續費",
       "notes": "",
@@ -2208,16 +2286,16 @@
      }
     },
     {
-     "bank": "第一銀行",
-     "bank_url": "https://www.findrate.tw/bank/26/",
-     "cash_buy": 34.836,
-     "cash_sell": 35.842,
-     "spot_buy": 35.139,
-     "spot_sell": 35.539,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "bank": "陽信銀行",
+     "bank_url": "https://www.findrate.tw/bank/36/",
+     "cash_buy": 34.75,
+     "cash_sell": 35.86,
+     "spot_buy": 35.15,
+     "spot_sell": 35.55,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
-      "raw": "每筆NT$100,非本行每筆$200",
-      "notes": "非本行每筆200",
+      "raw": "每筆NT$100",
+      "notes": "",
       "parsed": true,
       "sell": {
        "kind": "flat",
@@ -2234,65 +2312,65 @@
      }
     },
     {
-     "bank": "凱基銀行",
-     "bank_url": "https://www.findrate.tw/bank/33/",
-     "cash_buy": 34.82,
-     "cash_sell": 35.88,
-     "spot_buy": 35.145,
-     "spot_sell": 35.555,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "bank": "聯邦銀行",
+     "bank_url": "https://www.findrate.tw/bank/27/",
+     "cash_buy": 34.802,
+     "cash_sell": 35.862,
+     "spot_buy": 35.082,
+     "spot_sell": 35.582,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
-      "raw": "台幣總額之1%",
+      "raw": "台幣總額0.7%,最低NT$100",
       "notes": "",
       "parsed": true,
       "sell": {
        "kind": "percent",
        "flat_twd": null,
-       "pct": 0.01,
-       "min_twd": null
+       "pct": 0.006999999999999999,
+       "min_twd": 100.0
       },
       "buy": {
        "kind": "percent",
        "flat_twd": null,
-       "pct": 0.01,
-       "min_twd": null
+       "pct": 0.006999999999999999,
+       "min_twd": 100.0
       }
      }
     },
     {
-     "bank": "渣打銀行",
-     "bank_url": "https://www.findrate.tw/bank/23/",
-     "cash_buy": 34.851,
-     "cash_sell": 35.827,
-     "spot_buy": 35.138,
-     "spot_sell": 35.54,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "bank": "永豐銀行",
+     "bank_url": "https://www.findrate.tw/bank/21/",
+     "cash_buy": 34.8402,
+     "cash_sell": 35.9222,
+     "spot_buy": 35.1902,
+     "spot_sell": 35.5722,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
-      "raw": "每筆NT$500",
+      "raw": "每筆NT$100",
       "notes": "",
       "parsed": true,
       "sell": {
        "kind": "flat",
-       "flat_twd": 500.0,
+       "flat_twd": 100.0,
        "pct": null,
        "min_twd": null
       },
       "buy": {
        "kind": "flat",
-       "flat_twd": 500.0,
+       "flat_twd": 100.0,
        "pct": null,
        "min_twd": null
       }
      }
     },
     {
-     "bank": "元大銀行",
-     "bank_url": "https://www.findrate.tw/bank/4/",
-     "cash_buy": 34.78,
-     "cash_sell": 35.88,
-     "spot_buy": 35.18,
-     "spot_sell": 35.5,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "bank": "瑞興銀行",
+     "bank_url": "https://www.findrate.tw/bank/38/",
+     "cash_buy": 34.9224,
+     "cash_sell": 35.8224,
+     "spot_buy": 35.1724,
+     "spot_sell": 35.5724,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "每筆NT$100",
       "notes": "",
@@ -2318,7 +2396,7 @@
      "cash_sell": null,
      "spot_buy": 35.14,
      "spot_sell": 35.54,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "免手續費",
       "notes": "",
@@ -2338,39 +2416,65 @@
      }
     },
     {
-     "bank": "陽信銀行",
-     "bank_url": "https://www.findrate.tw/bank/36/",
-     "cash_buy": 34.74,
-     "cash_sell": 35.85,
-     "spot_buy": 35.14,
-     "spot_sell": 35.54,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "bank": "星展銀行",
+     "bank_url": "https://www.findrate.tw/bank/19/",
+     "cash_buy": 34.68,
+     "cash_sell": 35.95,
+     "spot_buy": 35.07,
+     "spot_sell": 35.58,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
-      "raw": "每筆NT$100",
+      "raw": "總額1%,最低NT$100",
       "notes": "",
       "parsed": true,
       "sell": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
+       "kind": "percent",
+       "flat_twd": null,
+       "pct": 0.01,
+       "min_twd": 100.0
       },
       "buy": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
+       "kind": "percent",
+       "flat_twd": null,
+       "pct": 0.01,
+       "min_twd": 100.0
+      }
+     }
+    },
+    {
+     "bank": "富邦銀行",
+     "bank_url": "https://www.findrate.tw/bank/8/",
+     "cash_buy": 34.6965,
+     "cash_sell": 35.9475,
+     "spot_buy": 35.062,
+     "spot_sell": 35.582,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "總額0.135%,最低NT$100（J卡8折優惠）",
+      "notes": "J卡8折優惠",
+      "parsed": true,
+      "sell": {
+       "kind": "percent",
+       "flat_twd": null,
+       "pct": 0.00135,
+       "min_twd": 100.0
+      },
+      "buy": {
+       "kind": "percent",
+       "flat_twd": null,
+       "pct": 0.00135,
+       "min_twd": 100.0
       }
      }
     },
     {
      "bank": "遠東商銀",
      "bank_url": "https://www.findrate.tw/bank/34/",
-     "cash_buy": 34.64,
-     "cash_sell": 35.84,
-     "spot_buy": 35.17,
-     "spot_sell": 35.52,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "cash_buy": 34.6366,
+     "cash_sell": 35.8366,
+     "spot_buy": 35.16,
+     "spot_sell": 35.51,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "總額1%,最低100",
       "notes": "",
@@ -2390,39 +2494,143 @@
      }
     },
     {
-     "bank": "聯邦銀行",
-     "bank_url": "https://www.findrate.tw/bank/27/",
-     "cash_buy": 34.811,
-     "cash_sell": 35.871,
-     "spot_buy": 35.161,
-     "spot_sell": 35.521,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "bank": "匯豐銀行",
+     "bank_url": "https://www.findrate.tw/bank/6/",
+     "cash_buy": 34.83652,
+     "cash_sell": 35.88473,
+     "spot_buy": 35.13652,
+     "spot_sell": 35.58473,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
-      "raw": "台幣總額0.7%,最低NT$100",
+      "raw": "台幣總額之0.5%",
       "notes": "",
       "parsed": true,
       "sell": {
        "kind": "percent",
        "flat_twd": null,
-       "pct": 0.006999999999999999,
-       "min_twd": 100.0
+       "pct": 0.005,
+       "min_twd": null
       },
       "buy": {
        "kind": "percent",
        "flat_twd": null,
-       "pct": 0.006999999999999999,
-       "min_twd": 100.0
+       "pct": 0.005,
+       "min_twd": null
       }
      }
     },
     {
-     "bank": "永豐銀行",
-     "bank_url": "https://www.findrate.tw/bank/21/",
-     "cash_buy": 34.8132,
-     "cash_sell": 35.8919,
-     "spot_buy": 35.1632,
-     "spot_sell": 35.5419,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "bank": "凱基銀行",
+     "bank_url": "https://www.findrate.tw/bank/33/",
+     "cash_buy": 34.849,
+     "cash_sell": 35.909,
+     "spot_buy": 35.174,
+     "spot_sell": 35.584,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "台幣總額之1%",
+      "notes": "",
+      "parsed": true,
+      "sell": {
+       "kind": "percent",
+       "flat_twd": null,
+       "pct": 0.01,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "percent",
+       "flat_twd": null,
+       "pct": 0.01,
+       "min_twd": null
+      }
+     }
+    },
+    {
+     "bank": "郵局",
+     "bank_url": "https://www.findrate.tw/bank/35/",
+     "cash_buy": 34.3,
+     "cash_sell": 35.93,
+     "spot_buy": 35.17,
+     "spot_sell": 35.57,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "免手續費",
+      "notes": "",
+      "parsed": true,
+      "sell": {
+       "kind": "flat",
+       "flat_twd": 0.0,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "flat",
+       "flat_twd": 0.0,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
+     "bank": "台新銀行",
+     "bank_url": "https://www.findrate.tw/bank/9/",
+     "cash_buy": 34.815,
+     "cash_sell": 35.831,
+     "spot_buy": 35.148,
+     "spot_sell": 35.498,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "有賬戶免手續費",
+      "notes": "",
+      "parsed": false,
+      "sell": {
+       "kind": "unknown",
+       "flat_twd": null,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "unknown",
+       "flat_twd": null,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
+     "bank": "土地銀行",
+     "bank_url": "https://www.findrate.tw/bank/12/",
+     "cash_buy": 34.77,
+     "cash_sell": 35.82,
+     "spot_buy": 35.01,
+     "spot_sell": 35.62,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "免手續費",
+      "notes": "",
+      "parsed": true,
+      "sell": {
+       "kind": "flat",
+       "flat_twd": 0.0,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "flat",
+       "flat_twd": 0.0,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
+     "bank": "新光銀行",
+     "bank_url": "https://www.findrate.tw/bank/17/",
+     "cash_buy": 34.667,
+     "cash_sell": 35.897,
+     "spot_buy": 35.167,
+     "spot_sell": 35.567,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "每筆NT$100",
       "notes": "",
@@ -2444,11 +2652,11 @@
     {
      "bank": "台中銀行",
      "bank_url": "https://www.findrate.tw/bank/7/",
-     "cash_buy": 34.69,
-     "cash_sell": 35.89,
-     "spot_buy": 35.14,
-     "spot_sell": 35.54,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "cash_buy": 34.71,
+     "cash_sell": 35.91,
+     "spot_buy": 35.11,
+     "spot_sell": 35.51,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "每筆NT$100",
       "notes": "",
@@ -2468,13 +2676,13 @@
      }
     },
     {
-     "bank": "瑞興銀行",
-     "bank_url": "https://www.findrate.tw/bank/38/",
-     "cash_buy": 34.9009,
-     "cash_sell": 35.8009,
-     "spot_buy": 35.1509,
-     "spot_sell": 35.5509,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "bank": "台新Richart",
+     "bank_url": "https://www.findrate.tw/bank/41/",
+     "cash_buy": null,
+     "cash_sell": null,
+     "spot_buy": 35.208,
+     "spot_sell": 35.438,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "每筆NT$100",
       "notes": "",
@@ -2489,110 +2697,6 @@
        "kind": "flat",
        "flat_twd": 100.0,
        "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "台新銀行",
-     "bank_url": "https://www.findrate.tw/bank/9/",
-     "cash_buy": 34.838,
-     "cash_sell": 35.854,
-     "spot_buy": 35.171,
-     "spot_sell": 35.521,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "有賬戶免手續費",
-      "notes": "",
-      "parsed": false,
-      "sell": {
-       "kind": "unknown",
-       "flat_twd": null,
-       "pct": null,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "unknown",
-       "flat_twd": null,
-       "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "高雄銀行",
-     "bank_url": "https://www.findrate.tw/bank/37/",
-     "cash_buy": 34.84,
-     "cash_sell": 35.84,
-     "spot_buy": 35.14,
-     "spot_sell": 35.54,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "每筆NT$100",
-      "notes": "",
-      "parsed": true,
-      "sell": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "郵局",
-     "bank_url": "https://www.findrate.tw/bank/35/",
-     "cash_buy": 34.27,
-     "cash_sell": 35.9,
-     "spot_buy": 35.14,
-     "spot_sell": 35.54,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "免手續費",
-      "notes": "",
-      "parsed": true,
-      "sell": {
-       "kind": "flat",
-       "flat_twd": 0.0,
-       "pct": null,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "flat",
-       "flat_twd": 0.0,
-       "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "匯豐銀行",
-     "bank_url": "https://www.findrate.tw/bank/6/",
-     "cash_buy": 34.81222,
-     "cash_sell": 35.86012,
-     "spot_buy": 35.11222,
-     "spot_sell": 35.56012,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "台幣總額之0.5%",
-      "notes": "",
-      "parsed": true,
-      "sell": {
-       "kind": "percent",
-       "flat_twd": null,
-       "pct": 0.005,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "percent",
-       "flat_twd": null,
-       "pct": 0.005,
        "min_twd": null
       }
      }
@@ -2600,11 +2704,11 @@
     {
      "bank": "板信銀行",
      "bank_url": "https://www.findrate.tw/bank/20/",
-     "cash_buy": 34.54,
-     "cash_sell": 35.84,
-     "spot_buy": 35.14,
-     "spot_sell": 35.54,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "cash_buy": 34.56,
+     "cash_sell": 35.86,
+     "spot_buy": 35.16,
+     "spot_sell": 35.56,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "台幣總額0.5%,最低NT$100",
       "notes": "",
@@ -2624,221 +2728,13 @@
      }
     },
     {
-     "bank": "新光銀行",
-     "bank_url": "https://www.findrate.tw/bank/17/",
-     "cash_buy": 34.638,
-     "cash_sell": 35.868,
-     "spot_buy": 35.138,
-     "spot_sell": 35.538,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "每筆NT$100",
-      "notes": "",
-      "parsed": true,
-      "sell": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "土地銀行",
-     "bank_url": "https://www.findrate.tw/bank/12/",
-     "cash_buy": 34.74,
-     "cash_sell": 35.79,
-     "spot_buy": 35.16,
-     "spot_sell": 35.52,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "免手續費",
-      "notes": "",
-      "parsed": true,
-      "sell": {
-       "kind": "flat",
-       "flat_twd": 0.0,
-       "pct": null,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "flat",
-       "flat_twd": 0.0,
-       "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "富邦銀行",
-     "bank_url": "https://www.findrate.tw/bank/8/",
-     "cash_buy": 34.7748,
-     "cash_sell": 35.9058,
-     "spot_buy": 35.1403,
-     "spot_sell": 35.5403,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "總額0.135%,最低NT$100（J卡8折優惠）",
-      "notes": "J卡8折優惠",
-      "parsed": true,
-      "sell": {
-       "kind": "percent",
-       "flat_twd": null,
-       "pct": 0.00135,
-       "min_twd": 100.0
-      },
-      "buy": {
-       "kind": "percent",
-       "flat_twd": null,
-       "pct": 0.00135,
-       "min_twd": 100.0
-      }
-     }
-    },
-    {
-     "bank": "台新Richart",
-     "bank_url": "https://www.findrate.tw/bank/41/",
-     "cash_buy": null,
-     "cash_sell": null,
-     "spot_buy": 35.231,
-     "spot_sell": 35.461,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "每筆NT$100",
-      "notes": "",
-      "parsed": true,
-      "sell": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "星展銀行",
-     "bank_url": "https://www.findrate.tw/bank/19/",
-     "cash_buy": 34.76,
-     "cash_sell": 35.92,
-     "spot_buy": 35.15,
-     "spot_sell": 35.55,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "總額1%,最低NT$100",
-      "notes": "",
-      "parsed": true,
-      "sell": {
-       "kind": "percent",
-       "flat_twd": null,
-       "pct": 0.01,
-       "min_twd": 100.0
-      },
-      "buy": {
-       "kind": "percent",
-       "flat_twd": null,
-       "pct": 0.01,
-       "min_twd": 100.0
-      }
-     }
-    },
-    {
-     "bank": "臺灣企銀",
-     "bank_url": "https://www.findrate.tw/bank/28/",
-     "cash_buy": 34.95,
-     "cash_sell": 35.95,
-     "spot_buy": 35.25,
-     "spot_sell": 35.65,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "總額0.7%,最低NT$100",
-      "notes": "",
-      "parsed": true,
-      "sell": {
-       "kind": "percent",
-       "flat_twd": null,
-       "pct": 0.006999999999999999,
-       "min_twd": 100.0
-      },
-      "buy": {
-       "kind": "percent",
-       "flat_twd": null,
-       "pct": 0.006999999999999999,
-       "min_twd": 100.0
-      }
-     }
-    },
-    {
-     "bank": "安泰銀行",
-     "bank_url": "https://www.findrate.tw/bank/15/",
-     "cash_buy": 34.61,
-     "cash_sell": 35.88,
-     "spot_buy": 35.16,
-     "spot_sell": 35.52,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "非本行每筆NT100",
-      "notes": "非本行客戶費率;本行客戶請洽銀行",
-      "parsed": true,
-      "sell": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "合作金庫",
-     "bank_url": "https://www.findrate.tw/bank/10/",
-     "cash_buy": 34.59,
-     "cash_sell": 35.855,
-     "spot_buy": 35.12,
-     "spot_sell": 35.52,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "每筆NT$100,有開戶免收",
-      "notes": "有開戶免收",
-      "parsed": true,
-      "sell": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
      "bank": "玉山銀行",
      "bank_url": "https://www.findrate.tw/bank/25/",
-     "cash_buy": 34.85,
-     "cash_sell": 35.85,
-     "spot_buy": 35.15,
-     "spot_sell": 35.55,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "cash_buy": 34.83,
+     "cash_sell": 35.83,
+     "spot_buy": 35.13,
+     "spot_sell": 35.53,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "每筆NT$100 ATM免收",
       "notes": "ATM免收",
@@ -2858,13 +2754,117 @@
      }
     },
     {
+     "bank": "高雄銀行",
+     "bank_url": "https://www.findrate.tw/bank/37/",
+     "cash_buy": 34.87,
+     "cash_sell": 35.87,
+     "spot_buy": 35.17,
+     "spot_sell": 35.57,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "每筆NT$100",
+      "notes": "",
+      "parsed": true,
+      "sell": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
+     "bank": "臺灣企銀",
+     "bank_url": "https://www.findrate.tw/bank/28/",
+     "cash_buy": 34.86,
+     "cash_sell": 35.86,
+     "spot_buy": 35.16,
+     "spot_sell": 35.56,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "總額0.7%,最低NT$100",
+      "notes": "",
+      "parsed": true,
+      "sell": {
+       "kind": "percent",
+       "flat_twd": null,
+       "pct": 0.006999999999999999,
+       "min_twd": 100.0
+      },
+      "buy": {
+       "kind": "percent",
+       "flat_twd": null,
+       "pct": 0.006999999999999999,
+       "min_twd": 100.0
+      }
+     }
+    },
+    {
+     "bank": "合作金庫",
+     "bank_url": "https://www.findrate.tw/bank/10/",
+     "cash_buy": 34.46,
+     "cash_sell": 35.925,
+     "spot_buy": 34.99,
+     "spot_sell": 35.59,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "每筆NT$100,有開戶免收",
+      "notes": "有開戶免收",
+      "parsed": true,
+      "sell": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
+     "bank": "安泰銀行",
+     "bank_url": "https://www.findrate.tw/bank/15/",
+     "cash_buy": 34.62,
+     "cash_sell": 35.89,
+     "spot_buy": 35.17,
+     "spot_sell": 35.53,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "非本行每筆NT100",
+      "notes": "非本行客戶費率;本行客戶請洽銀行",
+      "parsed": true,
+      "sell": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
      "bank": "王道銀行",
      "bank_url": "https://www.findrate.tw/bank/39/",
-     "cash_buy": 34.901,
-     "cash_sell": 35.801,
-     "spot_buy": 35.236,
-     "spot_sell": 35.466,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "cash_buy": 34.937,
+     "cash_sell": 35.837,
+     "spot_buy": 35.085,
+     "spot_sell": 35.586,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "最低NT$100",
       "notes": "",
@@ -2888,9 +2888,9 @@
      "bank_url": "https://www.findrate.tw/bank/3/",
      "cash_buy": null,
      "cash_sell": null,
-     "spot_buy": 35.1487,
-     "spot_sell": 35.5487,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "spot_buy": 35.1604,
+     "spot_sell": 35.5604,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "總額0.6%",
       "notes": "",
@@ -3019,13 +3019,65 @@
      }
     },
     {
+     "bank": "第一銀行",
+     "bank_url": "https://www.findrate.tw/bank/26/",
+     "cash_buy": null,
+     "cash_sell": null,
+     "spot_buy": 0.9548,
+     "spot_sell": 0.9948,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "每筆NT$100,非本行每筆$200",
+      "notes": "非本行每筆200",
+      "parsed": true,
+      "sell": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
+     "bank": "元大銀行",
+     "bank_url": "https://www.findrate.tw/bank/4/",
+     "cash_buy": null,
+     "cash_sell": null,
+     "spot_buy": 0.9466,
+     "spot_sell": 0.9966,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "每筆NT$100",
+      "notes": "",
+      "parsed": true,
+      "sell": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
      "bank": "彰化銀行",
      "bank_url": "https://www.findrate.tw/bank/16/",
      "cash_buy": null,
      "cash_sell": null,
-     "spot_buy": 0.9545,
-     "spot_sell": 0.9945,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "spot_buy": 0.956,
+     "spot_sell": 0.996,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "結購外幣現鈔免收",
       "notes": "僅結購(買外幣)方向明示免收",
@@ -3047,11 +3099,11 @@
     {
      "bank": "兆豐銀行",
      "bank_url": "https://www.findrate.tw/bank/5/",
-     "cash_buy": 0.839,
-     "cash_sell": 1.029,
-     "spot_buy": 0.949,
-     "spot_sell": 0.991,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "cash_buy": 0.842,
+     "cash_sell": 1.032,
+     "spot_buy": 0.952,
+     "spot_sell": 0.994,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "免手續費",
       "notes": "",
@@ -3071,65 +3123,39 @@
      }
     },
     {
-     "bank": "第一銀行",
-     "bank_url": "https://www.findrate.tw/bank/26/",
+     "bank": "陽信銀行",
+     "bank_url": "https://www.findrate.tw/bank/36/",
      "cash_buy": null,
      "cash_sell": null,
-     "spot_buy": 0.9534,
-     "spot_sell": 0.9934,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "spot_buy": 0.9209,
+     "spot_sell": 1.0209,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
-      "raw": "每筆NT$100,非本行每筆$200",
-      "notes": "非本行每筆200",
-      "parsed": true,
-      "sell": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "凱基銀行",
-     "bank_url": "https://www.findrate.tw/bank/33/",
-     "cash_buy": null,
-     "cash_sell": null,
-     "spot_buy": 0.95,
-     "spot_sell": 0.99,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "台幣總額之1%",
+      "raw": "每筆NT$100",
       "notes": "",
       "parsed": true,
       "sell": {
-       "kind": "percent",
-       "flat_twd": null,
-       "pct": 0.01,
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
        "min_twd": null
       },
       "buy": {
-       "kind": "percent",
-       "flat_twd": null,
-       "pct": 0.01,
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
        "min_twd": null
       }
      }
     },
     {
-     "bank": "元大銀行",
-     "bank_url": "https://www.findrate.tw/bank/4/",
+     "bank": "永豐銀行",
+     "bank_url": "https://www.findrate.tw/bank/21/",
      "cash_buy": null,
      "cash_sell": null,
-     "spot_buy": 0.9447,
-     "spot_sell": 0.9947,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "spot_buy": 0.9522,
+     "spot_sell": 0.9907,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "每筆NT$100",
       "notes": "",
@@ -3155,7 +3181,7 @@
      "cash_sell": 1.027,
      "spot_buy": 0.955,
      "spot_sell": 0.992,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "免手續費",
       "notes": "",
@@ -3169,214 +3195,6 @@
       "buy": {
        "kind": "flat",
        "flat_twd": 0.0,
-       "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "陽信銀行",
-     "bank_url": "https://www.findrate.tw/bank/36/",
-     "cash_buy": null,
-     "cash_sell": null,
-     "spot_buy": 0.9198,
-     "spot_sell": 1.0198,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "每筆NT$100",
-      "notes": "",
-      "parsed": true,
-      "sell": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "遠東商銀",
-     "bank_url": "https://www.findrate.tw/bank/34/",
-     "cash_buy": null,
-     "cash_sell": null,
-     "spot_buy": 0.9443,
-     "spot_sell": 0.9968,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "總額1%,最低100",
-      "notes": "",
-      "parsed": true,
-      "sell": {
-       "kind": "percent",
-       "flat_twd": null,
-       "pct": 0.01,
-       "min_twd": 100.0
-      },
-      "buy": {
-       "kind": "percent",
-       "flat_twd": null,
-       "pct": 0.01,
-       "min_twd": 100.0
-      }
-     }
-    },
-    {
-     "bank": "永豐銀行",
-     "bank_url": "https://www.findrate.tw/bank/21/",
-     "cash_buy": null,
-     "cash_sell": null,
-     "spot_buy": 0.9514,
-     "spot_sell": 0.9897,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "每筆NT$100",
-      "notes": "",
-      "parsed": true,
-      "sell": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "台新銀行",
-     "bank_url": "https://www.findrate.tw/bank/9/",
-     "cash_buy": null,
-     "cash_sell": null,
-     "spot_buy": 0.9519,
-     "spot_sell": 0.9879,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "有賬戶免手續費",
-      "notes": "",
-      "parsed": false,
-      "sell": {
-       "kind": "unknown",
-       "flat_twd": null,
-       "pct": null,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "unknown",
-       "flat_twd": null,
-       "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "新光銀行",
-     "bank_url": "https://www.findrate.tw/bank/17/",
-     "cash_buy": null,
-     "cash_sell": null,
-     "spot_buy": 0.949,
-     "spot_sell": 0.991,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "每筆NT$100",
-      "notes": "",
-      "parsed": true,
-      "sell": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "土地銀行",
-     "bank_url": "https://www.findrate.tw/bank/12/",
-     "cash_buy": null,
-     "cash_sell": null,
-     "spot_buy": 0.9442,
-     "spot_sell": 0.9942,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "免手續費",
-      "notes": "",
-      "parsed": true,
-      "sell": {
-       "kind": "flat",
-       "flat_twd": 0.0,
-       "pct": null,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "flat",
-       "flat_twd": 0.0,
-       "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "富邦銀行",
-     "bank_url": "https://www.findrate.tw/bank/8/",
-     "cash_buy": null,
-     "cash_sell": null,
-     "spot_buy": 0.9498,
-     "spot_sell": 0.9898,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "總額0.135%,最低NT$100（J卡8折優惠）",
-      "notes": "J卡8折優惠",
-      "parsed": true,
-      "sell": {
-       "kind": "percent",
-       "flat_twd": null,
-       "pct": 0.00135,
-       "min_twd": 100.0
-      },
-      "buy": {
-       "kind": "percent",
-       "flat_twd": null,
-       "pct": 0.00135,
-       "min_twd": 100.0
-      }
-     }
-    },
-    {
-     "bank": "台新Richart",
-     "bank_url": "https://www.findrate.tw/bank/41/",
-     "cash_buy": null,
-     "cash_sell": null,
-     "spot_buy": 0.9591,
-     "spot_sell": 0.9807,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "每筆NT$100",
-      "notes": "",
-      "parsed": true,
-      "sell": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "flat",
-       "flat_twd": 100.0,
        "pct": null,
        "min_twd": null
       }
@@ -3388,8 +3206,8 @@
      "cash_buy": null,
      "cash_sell": null,
      "spot_buy": 0.951,
-     "spot_sell": 0.989,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "spot_sell": 0.991,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "總額1%,最低NT$100",
       "notes": "",
@@ -3409,13 +3227,221 @@
      }
     },
     {
+     "bank": "富邦銀行",
+     "bank_url": "https://www.findrate.tw/bank/8/",
+     "cash_buy": null,
+     "cash_sell": null,
+     "spot_buy": 0.9415,
+     "spot_sell": 1.0015,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "總額0.135%,最低NT$100（J卡8折優惠）",
+      "notes": "J卡8折優惠",
+      "parsed": true,
+      "sell": {
+       "kind": "percent",
+       "flat_twd": null,
+       "pct": 0.00135,
+       "min_twd": 100.0
+      },
+      "buy": {
+       "kind": "percent",
+       "flat_twd": null,
+       "pct": 0.00135,
+       "min_twd": 100.0
+      }
+     }
+    },
+    {
+     "bank": "遠東商銀",
+     "bank_url": "https://www.findrate.tw/bank/34/",
+     "cash_buy": null,
+     "cash_sell": null,
+     "spot_buy": 0.9453,
+     "spot_sell": 0.9975,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "總額1%,最低100",
+      "notes": "",
+      "parsed": true,
+      "sell": {
+       "kind": "percent",
+       "flat_twd": null,
+       "pct": 0.01,
+       "min_twd": 100.0
+      },
+      "buy": {
+       "kind": "percent",
+       "flat_twd": null,
+       "pct": 0.01,
+       "min_twd": 100.0
+      }
+     }
+    },
+    {
+     "bank": "凱基銀行",
+     "bank_url": "https://www.findrate.tw/bank/33/",
+     "cash_buy": null,
+     "cash_sell": null,
+     "spot_buy": 0.951,
+     "spot_sell": 0.991,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "台幣總額之1%",
+      "notes": "",
+      "parsed": true,
+      "sell": {
+       "kind": "percent",
+       "flat_twd": null,
+       "pct": 0.01,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "percent",
+       "flat_twd": null,
+       "pct": 0.01,
+       "min_twd": null
+      }
+     }
+    },
+    {
+     "bank": "台新銀行",
+     "bank_url": "https://www.findrate.tw/bank/9/",
+     "cash_buy": null,
+     "cash_sell": null,
+     "spot_buy": 0.9538,
+     "spot_sell": 0.9898,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "有賬戶免手續費",
+      "notes": "",
+      "parsed": false,
+      "sell": {
+       "kind": "unknown",
+       "flat_twd": null,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "unknown",
+       "flat_twd": null,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
+     "bank": "土地銀行",
+     "bank_url": "https://www.findrate.tw/bank/12/",
+     "cash_buy": null,
+     "cash_sell": null,
+     "spot_buy": 0.9459,
+     "spot_sell": 0.9959,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "免手續費",
+      "notes": "",
+      "parsed": true,
+      "sell": {
+       "kind": "flat",
+       "flat_twd": 0.0,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "flat",
+       "flat_twd": 0.0,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
+     "bank": "新光銀行",
+     "bank_url": "https://www.findrate.tw/bank/17/",
+     "cash_buy": null,
+     "cash_sell": null,
+     "spot_buy": 0.951,
+     "spot_sell": 0.993,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "每筆NT$100",
+      "notes": "",
+      "parsed": true,
+      "sell": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
+     "bank": "台新Richart",
+     "bank_url": "https://www.findrate.tw/bank/41/",
+     "cash_buy": null,
+     "cash_sell": null,
+     "spot_buy": 0.961,
+     "spot_sell": 0.9826,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "每筆NT$100",
+      "notes": "",
+      "parsed": true,
+      "sell": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
+     "bank": "玉山銀行",
+     "bank_url": "https://www.findrate.tw/bank/25/",
+     "cash_buy": null,
+     "cash_sell": null,
+     "spot_buy": 0.952,
+     "spot_sell": 0.992,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "每筆NT$100 ATM免收",
+      "notes": "ATM免收",
+      "parsed": true,
+      "sell": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
      "bank": "臺灣企銀",
      "bank_url": "https://www.findrate.tw/bank/28/",
      "cash_buy": null,
      "cash_sell": null,
-     "spot_buy": 0.9532,
-     "spot_sell": 0.9892,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "spot_buy": 0.9519,
+     "spot_sell": 0.9879,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "總額0.7%,最低NT$100",
       "notes": "",
@@ -3439,38 +3465,12 @@
      "bank_url": "https://www.findrate.tw/bank/10/",
      "cash_buy": null,
      "cash_sell": null,
-     "spot_buy": 0.9546,
-     "spot_sell": 0.9946,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "spot_buy": 0.941,
+     "spot_sell": 1.001,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "每筆NT$100,有開戶免收",
       "notes": "有開戶免收",
-      "parsed": true,
-      "sell": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "玉山銀行",
-     "bank_url": "https://www.findrate.tw/bank/25/",
-     "cash_buy": null,
-     "cash_sell": null,
-     "spot_buy": 0.95,
-     "spot_sell": 0.99,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "每筆NT$100 ATM免收",
-      "notes": "ATM免收",
       "parsed": true,
       "sell": {
        "kind": "flat",
@@ -3491,9 +3491,9 @@
      "bank_url": "https://www.findrate.tw/bank/3/",
      "cash_buy": null,
      "cash_sell": null,
-     "spot_buy": 0.9495,
-     "spot_sell": 0.9895,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "spot_buy": 0.9507,
+     "spot_sell": 0.9907,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "總額0.6%",
       "notes": "",
@@ -3674,13 +3674,91 @@
      }
     },
     {
+     "bank": "渣打銀行",
+     "bank_url": "https://www.findrate.tw/bank/23/",
+     "cash_buy": 4.153,
+     "cash_sell": 4.295,
+     "spot_buy": 4.193,
+     "spot_sell": 4.255,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "每筆NT$500",
+      "notes": "",
+      "parsed": true,
+      "sell": {
+       "kind": "flat",
+       "flat_twd": 500.0,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "flat",
+       "flat_twd": 500.0,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
+     "bank": "第一銀行",
+     "bank_url": "https://www.findrate.tw/bank/26/",
+     "cash_buy": 4.066,
+     "cash_sell": 4.271,
+     "spot_buy": 4.193,
+     "spot_sell": 4.253,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "每筆NT$100,非本行每筆$200",
+      "notes": "非本行每筆200",
+      "parsed": true,
+      "sell": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
+     "bank": "元大銀行",
+     "bank_url": "https://www.findrate.tw/bank/4/",
+     "cash_buy": 4.128,
+     "cash_sell": 4.284,
+     "spot_buy": 4.197,
+     "spot_sell": 4.249,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "每筆NT$100",
+      "notes": "",
+      "parsed": true,
+      "sell": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
      "bank": "彰化銀行",
      "bank_url": "https://www.findrate.tw/bank/16/",
-     "cash_buy": 4.113,
-     "cash_sell": 4.273,
-     "spot_buy": 4.198,
-     "spot_sell": 4.248,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "cash_buy": 4.114,
+     "cash_sell": 4.274,
+     "spot_buy": 4.199,
+     "spot_sell": 4.249,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "結購外幣現鈔免收",
       "notes": "僅結購(買外幣)方向明示免收",
@@ -3702,141 +3780,11 @@
     {
      "bank": "兆豐銀行",
      "bank_url": "https://www.findrate.tw/bank/5/",
-     "cash_buy": 4.064,
-     "cash_sell": 4.27,
-     "spot_buy": 4.194,
-     "spot_sell": 4.254,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "免手續費",
-      "notes": "",
-      "parsed": true,
-      "sell": {
-       "kind": "flat",
-       "flat_twd": 0.0,
-       "pct": null,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "flat",
-       "flat_twd": 0.0,
-       "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "第一銀行",
-     "bank_url": "https://www.findrate.tw/bank/26/",
-     "cash_buy": 4.066,
+     "cash_buy": 4.065,
      "cash_sell": 4.271,
-     "spot_buy": 4.193,
-     "spot_sell": 4.253,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "每筆NT$100,非本行每筆$200",
-      "notes": "非本行每筆200",
-      "parsed": true,
-      "sell": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "凱基銀行",
-     "bank_url": "https://www.findrate.tw/bank/33/",
-     "cash_buy": 4.16,
-     "cash_sell": 4.29,
      "spot_buy": 4.195,
      "spot_sell": 4.255,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "台幣總額之1%",
-      "notes": "",
-      "parsed": true,
-      "sell": {
-       "kind": "percent",
-       "flat_twd": null,
-       "pct": 0.01,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "percent",
-       "flat_twd": null,
-       "pct": 0.01,
-       "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "渣打銀行",
-     "bank_url": "https://www.findrate.tw/bank/23/",
-     "cash_buy": 4.153,
-     "cash_sell": 4.295,
-     "spot_buy": 4.193,
-     "spot_sell": 4.255,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "每筆NT$500",
-      "notes": "",
-      "parsed": true,
-      "sell": {
-       "kind": "flat",
-       "flat_twd": 500.0,
-       "pct": null,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "flat",
-       "flat_twd": 500.0,
-       "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "元大銀行",
-     "bank_url": "https://www.findrate.tw/bank/4/",
-     "cash_buy": 4.129,
-     "cash_sell": 4.285,
-     "spot_buy": 4.198,
-     "spot_sell": 4.25,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "每筆NT$100",
-      "notes": "",
-      "parsed": true,
-      "sell": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "盤谷銀行",
-     "bank_url": "https://www.findrate.tw/bank/22/",
-     "cash_buy": null,
-     "cash_sell": null,
-     "spot_buy": 4.2,
-     "spot_sell": 4.26,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "免手續費",
       "notes": "",
@@ -3862,7 +3810,7 @@
      "cash_sell": 4.29,
      "spot_buy": 4.194,
      "spot_sell": 4.254,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "每筆NT$100",
       "notes": "",
@@ -3882,39 +3830,13 @@
      }
     },
     {
-     "bank": "遠東商銀",
-     "bank_url": "https://www.findrate.tw/bank/34/",
-     "cash_buy": 4.095,
-     "cash_sell": 4.305,
-     "spot_buy": 4.197,
-     "spot_sell": 4.253,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "總額1%,最低100",
-      "notes": "",
-      "parsed": true,
-      "sell": {
-       "kind": "percent",
-       "flat_twd": null,
-       "pct": 0.01,
-       "min_twd": 100.0
-      },
-      "buy": {
-       "kind": "percent",
-       "flat_twd": null,
-       "pct": 0.01,
-       "min_twd": 100.0
-      }
-     }
-    },
-    {
      "bank": "聯邦銀行",
      "bank_url": "https://www.findrate.tw/bank/27/",
-     "cash_buy": 4.164,
-     "cash_sell": 4.284,
-     "spot_buy": 4.194,
-     "spot_sell": 4.254,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "cash_buy": 4.166,
+     "cash_sell": 4.286,
+     "spot_buy": 4.186,
+     "spot_sell": 4.266,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "台幣總額0.7%,最低NT$100",
       "notes": "",
@@ -3936,11 +3858,297 @@
     {
      "bank": "永豐銀行",
      "bank_url": "https://www.findrate.tw/bank/21/",
-     "cash_buy": 4.1566,
-     "cash_sell": 4.2937,
-     "spot_buy": 4.1966,
-     "spot_sell": 4.2537,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "cash_buy": 4.1575,
+     "cash_sell": 4.2951,
+     "spot_buy": 4.1975,
+     "spot_sell": 4.2551,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "每筆NT$100",
+      "notes": "",
+      "parsed": true,
+      "sell": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
+     "bank": "瑞興銀行",
+     "bank_url": "https://www.findrate.tw/bank/38/",
+     "cash_buy": 4.1654,
+     "cash_sell": 4.2854,
+     "spot_buy": 4.1954,
+     "spot_sell": 4.2554,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "每筆NT$100",
+      "notes": "",
+      "parsed": true,
+      "sell": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
+     "bank": "盤谷銀行",
+     "bank_url": "https://www.findrate.tw/bank/22/",
+     "cash_buy": null,
+     "cash_sell": null,
+     "spot_buy": 4.2,
+     "spot_sell": 4.26,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "免手續費",
+      "notes": "",
+      "parsed": true,
+      "sell": {
+       "kind": "flat",
+       "flat_twd": 0.0,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "flat",
+       "flat_twd": 0.0,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
+     "bank": "星展銀行",
+     "bank_url": "https://www.findrate.tw/bank/19/",
+     "cash_buy": 4.167,
+     "cash_sell": 4.282,
+     "spot_buy": 4.19,
+     "spot_sell": 4.262,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "總額1%,最低NT$100",
+      "notes": "",
+      "parsed": true,
+      "sell": {
+       "kind": "percent",
+       "flat_twd": null,
+       "pct": 0.01,
+       "min_twd": 100.0
+      },
+      "buy": {
+       "kind": "percent",
+       "flat_twd": null,
+       "pct": 0.01,
+       "min_twd": 100.0
+      }
+     }
+    },
+    {
+     "bank": "富邦銀行",
+     "bank_url": "https://www.findrate.tw/bank/8/",
+     "cash_buy": 4.1196,
+     "cash_sell": 4.3036,
+     "spot_buy": 4.1856,
+     "spot_sell": 4.2636,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "總額0.135%,最低NT$100（J卡8折優惠）",
+      "notes": "J卡8折優惠",
+      "parsed": true,
+      "sell": {
+       "kind": "percent",
+       "flat_twd": null,
+       "pct": 0.00135,
+       "min_twd": 100.0
+      },
+      "buy": {
+       "kind": "percent",
+       "flat_twd": null,
+       "pct": 0.00135,
+       "min_twd": 100.0
+      }
+     }
+    },
+    {
+     "bank": "遠東商銀",
+     "bank_url": "https://www.findrate.tw/bank/34/",
+     "cash_buy": 4.0927,
+     "cash_sell": 4.3027,
+     "spot_buy": 4.195,
+     "spot_sell": 4.25,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "總額1%,最低100",
+      "notes": "",
+      "parsed": true,
+      "sell": {
+       "kind": "percent",
+       "flat_twd": null,
+       "pct": 0.01,
+       "min_twd": 100.0
+      },
+      "buy": {
+       "kind": "percent",
+       "flat_twd": null,
+       "pct": 0.01,
+       "min_twd": 100.0
+      }
+     }
+    },
+    {
+     "bank": "匯豐銀行",
+     "bank_url": "https://www.findrate.tw/bank/6/",
+     "cash_buy": 4.09085,
+     "cash_sell": 4.35794,
+     "spot_buy": 4.19085,
+     "spot_sell": 4.25794,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "台幣總額之0.5%",
+      "notes": "",
+      "parsed": true,
+      "sell": {
+       "kind": "percent",
+       "flat_twd": null,
+       "pct": 0.005,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "percent",
+       "flat_twd": null,
+       "pct": 0.005,
+       "min_twd": null
+      }
+     }
+    },
+    {
+     "bank": "凱基銀行",
+     "bank_url": "https://www.findrate.tw/bank/33/",
+     "cash_buy": 4.161,
+     "cash_sell": 4.291,
+     "spot_buy": 4.196,
+     "spot_sell": 4.256,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "台幣總額之1%",
+      "notes": "",
+      "parsed": true,
+      "sell": {
+       "kind": "percent",
+       "flat_twd": null,
+       "pct": 0.01,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "percent",
+       "flat_twd": null,
+       "pct": 0.01,
+       "min_twd": null
+      }
+     }
+    },
+    {
+     "bank": "郵局",
+     "bank_url": "https://www.findrate.tw/bank/35/",
+     "cash_buy": 4.025,
+     "cash_sell": 4.271,
+     "spot_buy": 4.195,
+     "spot_sell": 4.255,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "免手續費",
+      "notes": "",
+      "parsed": true,
+      "sell": {
+       "kind": "flat",
+       "flat_twd": 0.0,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "flat",
+       "flat_twd": 0.0,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
+     "bank": "台新銀行",
+     "bank_url": "https://www.findrate.tw/bank/9/",
+     "cash_buy": 4.1557,
+     "cash_sell": 4.2957,
+     "spot_buy": 4.2007,
+     "spot_sell": 4.2507,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "有賬戶免手續費",
+      "notes": "",
+      "parsed": false,
+      "sell": {
+       "kind": "unknown",
+       "flat_twd": null,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "unknown",
+       "flat_twd": null,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
+     "bank": "土地銀行",
+     "bank_url": "https://www.findrate.tw/bank/12/",
+     "cash_buy": 4.069,
+     "cash_sell": 4.285,
+     "spot_buy": 4.195,
+     "spot_sell": 4.255,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "免手續費",
+      "notes": "",
+      "parsed": true,
+      "sell": {
+       "kind": "flat",
+       "flat_twd": 0.0,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "flat",
+       "flat_twd": 0.0,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
+     "bank": "新光銀行",
+     "bank_url": "https://www.findrate.tw/bank/17/",
+     "cash_buy": 4.104,
+     "cash_sell": 4.284,
+     "spot_buy": 4.194,
+     "spot_sell": 4.254,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "每筆NT$100",
       "notes": "",
@@ -3966,7 +4174,7 @@
      "cash_sell": 4.286,
      "spot_buy": 4.196,
      "spot_sell": 4.252,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "每筆NT$100",
       "notes": "",
@@ -3986,13 +4194,13 @@
      }
     },
     {
-     "bank": "瑞興銀行",
-     "bank_url": "https://www.findrate.tw/bank/38/",
-     "cash_buy": 4.1635,
-     "cash_sell": 4.2835,
-     "spot_buy": 4.1935,
-     "spot_sell": 4.2535,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "bank": "台新Richart",
+     "bank_url": "https://www.findrate.tw/bank/41/",
+     "cash_buy": null,
+     "cash_sell": null,
+     "spot_buy": 4.2107,
+     "spot_sell": 4.2407,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "每筆NT$100",
       "notes": "",
@@ -4007,110 +4215,6 @@
        "kind": "flat",
        "flat_twd": 100.0,
        "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "台新銀行",
-     "bank_url": "https://www.findrate.tw/bank/9/",
-     "cash_buy": 4.1552,
-     "cash_sell": 4.2952,
-     "spot_buy": 4.2002,
-     "spot_sell": 4.2502,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "有賬戶免手續費",
-      "notes": "",
-      "parsed": false,
-      "sell": {
-       "kind": "unknown",
-       "flat_twd": null,
-       "pct": null,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "unknown",
-       "flat_twd": null,
-       "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "高雄銀行",
-     "bank_url": "https://www.findrate.tw/bank/37/",
-     "cash_buy": 4.144,
-     "cash_sell": 4.304,
-     "spot_buy": 4.194,
-     "spot_sell": 4.254,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "每筆NT$100",
-      "notes": "",
-      "parsed": true,
-      "sell": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "郵局",
-     "bank_url": "https://www.findrate.tw/bank/35/",
-     "cash_buy": 4.024,
-     "cash_sell": 4.27,
-     "spot_buy": 4.194,
-     "spot_sell": 4.254,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "免手續費",
-      "notes": "",
-      "parsed": true,
-      "sell": {
-       "kind": "flat",
-       "flat_twd": 0.0,
-       "pct": null,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "flat",
-       "flat_twd": 0.0,
-       "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "匯豐銀行",
-     "bank_url": "https://www.findrate.tw/bank/6/",
-     "cash_buy": 4.08982,
-     "cash_sell": 4.35689,
-     "spot_buy": 4.18982,
-     "spot_sell": 4.25689,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "台幣總額之0.5%",
-      "notes": "",
-      "parsed": true,
-      "sell": {
-       "kind": "percent",
-       "flat_twd": null,
-       "pct": 0.005,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "percent",
-       "flat_twd": null,
-       "pct": 0.005,
        "min_twd": null
       }
      }
@@ -4122,7 +4226,7 @@
      "cash_sell": 4.272,
      "spot_buy": 4.194,
      "spot_sell": 4.254,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "台幣總額0.5%,最低NT$100",
       "notes": "",
@@ -4142,13 +4246,39 @@
      }
     },
     {
-     "bank": "新光銀行",
-     "bank_url": "https://www.findrate.tw/bank/17/",
-     "cash_buy": 4.103,
-     "cash_sell": 4.283,
-     "spot_buy": 4.193,
-     "spot_sell": 4.253,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "bank": "玉山銀行",
+     "bank_url": "https://www.findrate.tw/bank/25/",
+     "cash_buy": 4.122,
+     "cash_sell": 4.282,
+     "spot_buy": 4.192,
+     "spot_sell": 4.252,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "每筆NT$100 ATM免收",
+      "notes": "ATM免收",
+      "parsed": true,
+      "sell": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
+     "bank": "高雄銀行",
+     "bank_url": "https://www.findrate.tw/bank/37/",
+     "cash_buy": 4.145,
+     "cash_sell": 4.305,
+     "spot_buy": 4.195,
+     "spot_sell": 4.255,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "每筆NT$100",
       "notes": "",
@@ -4164,121 +4294,17 @@
        "flat_twd": 100.0,
        "pct": null,
        "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "土地銀行",
-     "bank_url": "https://www.findrate.tw/bank/12/",
-     "cash_buy": 4.068,
-     "cash_sell": 4.272,
-     "spot_buy": 4.194,
-     "spot_sell": 4.254,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "免手續費",
-      "notes": "",
-      "parsed": true,
-      "sell": {
-       "kind": "flat",
-       "flat_twd": 0.0,
-       "pct": null,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "flat",
-       "flat_twd": 0.0,
-       "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "富邦銀行",
-     "bank_url": "https://www.findrate.tw/bank/8/",
-     "cash_buy": 4.1309,
-     "cash_sell": 4.2909,
-     "spot_buy": 4.1969,
-     "spot_sell": 4.2509,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "總額0.135%,最低NT$100（J卡8折優惠）",
-      "notes": "J卡8折優惠",
-      "parsed": true,
-      "sell": {
-       "kind": "percent",
-       "flat_twd": null,
-       "pct": 0.00135,
-       "min_twd": 100.0
-      },
-      "buy": {
-       "kind": "percent",
-       "flat_twd": null,
-       "pct": 0.00135,
-       "min_twd": 100.0
-      }
-     }
-    },
-    {
-     "bank": "台新Richart",
-     "bank_url": "https://www.findrate.tw/bank/41/",
-     "cash_buy": null,
-     "cash_sell": null,
-     "spot_buy": 4.2102,
-     "spot_sell": 4.2402,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "每筆NT$100",
-      "notes": "",
-      "parsed": true,
-      "sell": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "星展銀行",
-     "bank_url": "https://www.findrate.tw/bank/19/",
-     "cash_buy": 4.173,
-     "cash_sell": 4.274,
-     "spot_buy": 4.196,
-     "spot_sell": 4.254,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "總額1%,最低NT$100",
-      "notes": "",
-      "parsed": true,
-      "sell": {
-       "kind": "percent",
-       "flat_twd": null,
-       "pct": 0.01,
-       "min_twd": 100.0
-      },
-      "buy": {
-       "kind": "percent",
-       "flat_twd": null,
-       "pct": 0.01,
-       "min_twd": 100.0
       }
      }
     },
     {
      "bank": "臺灣企銀",
      "bank_url": "https://www.findrate.tw/bank/28/",
-     "cash_buy": 4.169,
-     "cash_sell": 4.289,
-     "spot_buy": 4.204,
-     "spot_sell": 4.254,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "cash_buy": 4.166,
+     "cash_sell": 4.286,
+     "spot_buy": 4.201,
+     "spot_sell": 4.251,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "總額0.7%,最低NT$100",
       "notes": "",
@@ -4298,39 +4324,13 @@
      }
     },
     {
-     "bank": "安泰銀行",
-     "bank_url": "https://www.findrate.tw/bank/15/",
-     "cash_buy": 4.081,
-     "cash_sell": 4.267,
-     "spot_buy": 4.194,
-     "spot_sell": 4.254,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "非本行每筆NT100",
-      "notes": "非本行客戶費率;本行客戶請洽銀行",
-      "parsed": true,
-      "sell": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
      "bank": "合作金庫",
      "bank_url": "https://www.findrate.tw/bank/10/",
-     "cash_buy": 4.0835,
-     "cash_sell": 4.269,
-     "spot_buy": 4.1965,
-     "spot_sell": 4.2565,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "cash_buy": 4.0727,
+     "cash_sell": 4.2782,
+     "spot_buy": 4.1857,
+     "spot_sell": 4.2657,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "每筆NT$100,有開戶免收",
       "notes": "有開戶免收",
@@ -4350,16 +4350,16 @@
      }
     },
     {
-     "bank": "玉山銀行",
-     "bank_url": "https://www.findrate.tw/bank/25/",
-     "cash_buy": 4.122,
-     "cash_sell": 4.282,
-     "spot_buy": 4.192,
-     "spot_sell": 4.252,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "bank": "安泰銀行",
+     "bank_url": "https://www.findrate.tw/bank/15/",
+     "cash_buy": 4.08,
+     "cash_sell": 4.266,
+     "spot_buy": 4.193,
+     "spot_sell": 4.253,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
-      "raw": "每筆NT$100 ATM免收",
-      "notes": "ATM免收",
+      "raw": "非本行每筆NT100",
+      "notes": "非本行客戶費率;本行客戶請洽銀行",
       "parsed": true,
       "sell": {
        "kind": "flat",
@@ -4380,9 +4380,9 @@
      "bank_url": "https://www.findrate.tw/bank/39/",
      "cash_buy": null,
      "cash_sell": null,
-     "spot_buy": 4.202,
-     "spot_sell": 4.244,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "spot_buy": 4.126,
+     "spot_sell": 4.326,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "最低NT$100",
       "notes": "",
@@ -4406,9 +4406,9 @@
      "bank_url": "https://www.findrate.tw/bank/3/",
      "cash_buy": null,
      "cash_sell": null,
-     "spot_buy": 4.1933,
-     "spot_sell": 4.2533,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "spot_buy": 4.1947,
+     "spot_sell": 4.2547,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "總額0.6%",
       "notes": "",
@@ -4563,13 +4563,91 @@
      }
     },
     {
+     "bank": "渣打銀行",
+     "bank_url": "https://www.findrate.tw/bank/23/",
+     "cash_buy": 25.112,
+     "cash_sell": 25.762,
+     "spot_buy": 25.332,
+     "spot_sell": 25.542,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "每筆NT$500",
+      "notes": "",
+      "parsed": true,
+      "sell": {
+       "kind": "flat",
+       "flat_twd": 500.0,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "flat",
+       "flat_twd": 500.0,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
+     "bank": "第一銀行",
+     "bank_url": "https://www.findrate.tw/bank/26/",
+     "cash_buy": null,
+     "cash_sell": null,
+     "spot_buy": 25.327,
+     "spot_sell": 25.527,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "每筆NT$100,非本行每筆$200",
+      "notes": "非本行每筆200",
+      "parsed": true,
+      "sell": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
+     "bank": "元大銀行",
+     "bank_url": "https://www.findrate.tw/bank/4/",
+     "cash_buy": null,
+     "cash_sell": null,
+     "spot_buy": 25.34,
+     "spot_sell": 25.5,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "每筆NT$100",
+      "notes": "",
+      "parsed": true,
+      "sell": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
      "bank": "彰化銀行",
      "bank_url": "https://www.findrate.tw/bank/16/",
      "cash_buy": null,
      "cash_sell": null,
-     "spot_buy": 25.324,
-     "spot_sell": 25.524,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "spot_buy": 25.332,
+     "spot_sell": 25.532,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "結購外幣現鈔免收",
       "notes": "僅結購(買外幣)方向明示免收",
@@ -4591,11 +4669,11 @@
     {
      "bank": "兆豐銀行",
      "bank_url": "https://www.findrate.tw/bank/5/",
-     "cash_buy": 24.85,
-     "cash_sell": 25.74,
-     "spot_buy": 25.34,
-     "spot_sell": 25.52,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "cash_buy": 24.86,
+     "cash_sell": 25.75,
+     "spot_buy": 25.35,
+     "spot_sell": 25.53,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "免手續費",
       "notes": "",
@@ -4615,16 +4693,16 @@
      }
     },
     {
-     "bank": "第一銀行",
-     "bank_url": "https://www.findrate.tw/bank/26/",
+     "bank": "陽信銀行",
+     "bank_url": "https://www.findrate.tw/bank/36/",
      "cash_buy": null,
      "cash_sell": null,
-     "spot_buy": 25.324,
-     "spot_sell": 25.524,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "spot_buy": 25.33,
+     "spot_sell": 25.53,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
-      "raw": "每筆NT$100,非本行每筆$200",
-      "notes": "非本行每筆200",
+      "raw": "每筆NT$100",
+      "notes": "",
       "parsed": true,
       "sell": {
        "kind": "flat",
@@ -4641,65 +4719,39 @@
      }
     },
     {
-     "bank": "凱基銀行",
-     "bank_url": "https://www.findrate.tw/bank/33/",
+     "bank": "聯邦銀行",
+     "bank_url": "https://www.findrate.tw/bank/27/",
      "cash_buy": null,
      "cash_sell": null,
-     "spot_buy": 25.319,
-     "spot_sell": 25.539,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "spot_buy": 25.288,
+     "spot_sell": 25.588,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
-      "raw": "台幣總額之1%",
+      "raw": "台幣總額0.7%,最低NT$100",
       "notes": "",
       "parsed": true,
       "sell": {
        "kind": "percent",
        "flat_twd": null,
-       "pct": 0.01,
-       "min_twd": null
+       "pct": 0.006999999999999999,
+       "min_twd": 100.0
       },
       "buy": {
        "kind": "percent",
        "flat_twd": null,
-       "pct": 0.01,
-       "min_twd": null
+       "pct": 0.006999999999999999,
+       "min_twd": 100.0
       }
      }
     },
     {
-     "bank": "渣打銀行",
-     "bank_url": "https://www.findrate.tw/bank/23/",
-     "cash_buy": 25.098,
-     "cash_sell": 25.748,
-     "spot_buy": 25.318,
-     "spot_sell": 25.528,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "每筆NT$500",
-      "notes": "",
-      "parsed": true,
-      "sell": {
-       "kind": "flat",
-       "flat_twd": 500.0,
-       "pct": null,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "flat",
-       "flat_twd": 500.0,
-       "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "元大銀行",
-     "bank_url": "https://www.findrate.tw/bank/4/",
+     "bank": "永豐銀行",
+     "bank_url": "https://www.findrate.tw/bank/21/",
      "cash_buy": null,
      "cash_sell": null,
-     "spot_buy": 25.34,
-     "spot_sell": 25.5,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "spot_buy": 25.3298,
+     "spot_sell": 25.5535,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "每筆NT$100",
       "notes": "",
@@ -4725,7 +4777,7 @@
      "cash_sell": null,
      "spot_buy": 25.28,
      "spot_sell": 25.58,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "免手續費",
       "notes": "",
@@ -4745,28 +4797,54 @@
      }
     },
     {
-     "bank": "陽信銀行",
-     "bank_url": "https://www.findrate.tw/bank/36/",
-     "cash_buy": null,
-     "cash_sell": null,
-     "spot_buy": 25.32,
-     "spot_sell": 25.52,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "bank": "星展銀行",
+     "bank_url": "https://www.findrate.tw/bank/19/",
+     "cash_buy": 25.178,
+     "cash_sell": 25.675,
+     "spot_buy": 25.315,
+     "spot_sell": 25.547,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
-      "raw": "每筆NT$100",
+      "raw": "總額1%,最低NT$100",
       "notes": "",
       "parsed": true,
       "sell": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
+       "kind": "percent",
+       "flat_twd": null,
+       "pct": 0.01,
+       "min_twd": 100.0
       },
       "buy": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
+       "kind": "percent",
+       "flat_twd": null,
+       "pct": 0.01,
+       "min_twd": 100.0
+      }
+     }
+    },
+    {
+     "bank": "富邦銀行",
+     "bank_url": "https://www.findrate.tw/bank/8/",
+     "cash_buy": null,
+     "cash_sell": null,
+     "spot_buy": 25.2386,
+     "spot_sell": 25.6186,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "總額0.135%,最低NT$100（J卡8折優惠）",
+      "notes": "J卡8折優惠",
+      "parsed": true,
+      "sell": {
+       "kind": "percent",
+       "flat_twd": null,
+       "pct": 0.00135,
+       "min_twd": 100.0
+      },
+      "buy": {
+       "kind": "percent",
+       "flat_twd": null,
+       "pct": 0.00135,
+       "min_twd": 100.0
       }
      }
     },
@@ -4775,9 +4853,9 @@
      "bank_url": "https://www.findrate.tw/bank/34/",
      "cash_buy": null,
      "cash_sell": null,
-     "spot_buy": 25.31,
+     "spot_buy": 25.32,
      "spot_sell": 25.53,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "總額1%,最低100",
       "notes": "",
@@ -4797,39 +4875,117 @@
      }
     },
     {
-     "bank": "聯邦銀行",
-     "bank_url": "https://www.findrate.tw/bank/27/",
+     "bank": "匯豐銀行",
+     "bank_url": "https://www.findrate.tw/bank/6/",
      "cash_buy": null,
      "cash_sell": null,
-     "spot_buy": 25.332,
-     "spot_sell": 25.512,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "spot_buy": 25.31763,
+     "spot_sell": 25.55533,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
-      "raw": "台幣總額0.7%,最低NT$100",
+      "raw": "台幣總額之0.5%",
       "notes": "",
       "parsed": true,
       "sell": {
        "kind": "percent",
        "flat_twd": null,
-       "pct": 0.006999999999999999,
-       "min_twd": 100.0
+       "pct": 0.005,
+       "min_twd": null
       },
       "buy": {
        "kind": "percent",
        "flat_twd": null,
-       "pct": 0.006999999999999999,
-       "min_twd": 100.0
+       "pct": 0.005,
+       "min_twd": null
       }
      }
     },
     {
-     "bank": "永豐銀行",
-     "bank_url": "https://www.findrate.tw/bank/21/",
+     "bank": "凱基銀行",
+     "bank_url": "https://www.findrate.tw/bank/33/",
      "cash_buy": null,
      "cash_sell": null,
-     "spot_buy": 25.3199,
-     "spot_sell": 25.5411,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "spot_buy": 25.333,
+     "spot_sell": 25.553,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "台幣總額之1%",
+      "notes": "",
+      "parsed": true,
+      "sell": {
+       "kind": "percent",
+       "flat_twd": null,
+       "pct": 0.01,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "percent",
+       "flat_twd": null,
+       "pct": 0.01,
+       "min_twd": null
+      }
+     }
+    },
+    {
+     "bank": "台新銀行",
+     "bank_url": "https://www.findrate.tw/bank/9/",
+     "cash_buy": 25.001,
+     "cash_sell": 25.661,
+     "spot_buy": 25.301,
+     "spot_sell": 25.561,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "有賬戶免手續費",
+      "notes": "",
+      "parsed": false,
+      "sell": {
+       "kind": "unknown",
+       "flat_twd": null,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "unknown",
+       "flat_twd": null,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
+     "bank": "土地銀行",
+     "bank_url": "https://www.findrate.tw/bank/12/",
+     "cash_buy": null,
+     "cash_sell": null,
+     "spot_buy": 25.35,
+     "spot_sell": 25.51,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "免手續費",
+      "notes": "",
+      "parsed": true,
+      "sell": {
+       "kind": "flat",
+       "flat_twd": 0.0,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "flat",
+       "flat_twd": 0.0,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
+     "bank": "新光銀行",
+     "bank_url": "https://www.findrate.tw/bank/17/",
+     "cash_buy": null,
+     "cash_sell": null,
+     "spot_buy": 25.342,
+     "spot_sell": 25.542,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "每筆NT$100",
       "notes": "",
@@ -4853,9 +5009,9 @@
      "bank_url": "https://www.findrate.tw/bank/7/",
      "cash_buy": null,
      "cash_sell": null,
-     "spot_buy": 25.32,
-     "spot_sell": 25.52,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "spot_buy": 25.33,
+     "spot_sell": 25.53,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "每筆NT$100",
       "notes": "",
@@ -4875,79 +5031,27 @@
      }
     },
     {
-     "bank": "台新銀行",
-     "bank_url": "https://www.findrate.tw/bank/9/",
-     "cash_buy": 24.995,
-     "cash_sell": 25.655,
-     "spot_buy": 25.295,
-     "spot_sell": 25.555,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "有賬戶免手續費",
-      "notes": "",
-      "parsed": false,
-      "sell": {
-       "kind": "unknown",
-       "flat_twd": null,
-       "pct": null,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "unknown",
-       "flat_twd": null,
-       "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "高雄銀行",
-     "bank_url": "https://www.findrate.tw/bank/37/",
-     "cash_buy": 25.15,
-     "cash_sell": 25.69,
-     "spot_buy": 25.35,
-     "spot_sell": 25.49,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "每筆NT$100",
-      "notes": "",
-      "parsed": true,
-      "sell": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "匯豐銀行",
-     "bank_url": "https://www.findrate.tw/bank/6/",
+     "bank": "台新Richart",
+     "bank_url": "https://www.findrate.tw/bank/41/",
      "cash_buy": null,
      "cash_sell": null,
-     "spot_buy": 25.30144,
-     "spot_sell": 25.53899,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "spot_buy": 25.353,
+     "spot_sell": 25.509,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
-      "raw": "台幣總額之0.5%",
+      "raw": "每筆NT$100",
       "notes": "",
       "parsed": true,
       "sell": {
-       "kind": "percent",
-       "flat_twd": null,
-       "pct": 0.005,
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
        "min_twd": null
       },
       "buy": {
-       "kind": "percent",
-       "flat_twd": null,
-       "pct": 0.005,
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
        "min_twd": null
       }
      }
@@ -4959,7 +5063,7 @@
      "cash_sell": null,
      "spot_buy": 25.31,
      "spot_sell": 25.54,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "台幣總額0.5%,最低NT$100",
       "notes": "",
@@ -4979,91 +5083,39 @@
      }
     },
     {
-     "bank": "新光銀行",
-     "bank_url": "https://www.findrate.tw/bank/17/",
-     "cash_buy": null,
-     "cash_sell": null,
-     "spot_buy": 25.321,
-     "spot_sell": 25.521,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "每筆NT$100",
-      "notes": "",
-      "parsed": true,
-      "sell": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "土地銀行",
-     "bank_url": "https://www.findrate.tw/bank/12/",
+     "bank": "玉山銀行",
+     "bank_url": "https://www.findrate.tw/bank/25/",
      "cash_buy": null,
      "cash_sell": null,
      "spot_buy": 25.35,
      "spot_sell": 25.51,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
-      "raw": "免手續費",
-      "notes": "",
+      "raw": "每筆NT$100 ATM免收",
+      "notes": "ATM免收",
       "parsed": true,
       "sell": {
        "kind": "flat",
-       "flat_twd": 0.0,
+       "flat_twd": 100.0,
        "pct": null,
        "min_twd": null
       },
       "buy": {
        "kind": "flat",
-       "flat_twd": 0.0,
+       "flat_twd": 100.0,
        "pct": null,
        "min_twd": null
       }
      }
     },
     {
-     "bank": "富邦銀行",
-     "bank_url": "https://www.findrate.tw/bank/8/",
-     "cash_buy": null,
-     "cash_sell": null,
-     "spot_buy": 25.3032,
-     "spot_sell": 25.5432,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "總額0.135%,最低NT$100（J卡8折優惠）",
-      "notes": "J卡8折優惠",
-      "parsed": true,
-      "sell": {
-       "kind": "percent",
-       "flat_twd": null,
-       "pct": 0.00135,
-       "min_twd": 100.0
-      },
-      "buy": {
-       "kind": "percent",
-       "flat_twd": null,
-       "pct": 0.00135,
-       "min_twd": 100.0
-      }
-     }
-    },
-    {
-     "bank": "台新Richart",
-     "bank_url": "https://www.findrate.tw/bank/41/",
-     "cash_buy": null,
-     "cash_sell": null,
-     "spot_buy": 25.347,
-     "spot_sell": 25.503,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "bank": "高雄銀行",
+     "bank_url": "https://www.findrate.tw/bank/37/",
+     "cash_buy": 25.17,
+     "cash_sell": 25.71,
+     "spot_buy": 25.37,
+     "spot_sell": 25.51,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "每筆NT$100",
       "notes": "",
@@ -5079,32 +5131,6 @@
        "flat_twd": 100.0,
        "pct": null,
        "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "星展銀行",
-     "bank_url": "https://www.findrate.tw/bank/19/",
-     "cash_buy": 25.214,
-     "cash_sell": 25.629,
-     "spot_buy": 25.353,
-     "spot_sell": 25.499,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "總額1%,最低NT$100",
-      "notes": "",
-      "parsed": true,
-      "sell": {
-       "kind": "percent",
-       "flat_twd": null,
-       "pct": 0.01,
-       "min_twd": 100.0
-      },
-      "buy": {
-       "kind": "percent",
-       "flat_twd": null,
-       "pct": 0.01,
-       "min_twd": 100.0
       }
      }
     },
@@ -5113,9 +5139,9 @@
      "bank_url": "https://www.findrate.tw/bank/28/",
      "cash_buy": null,
      "cash_sell": null,
-     "spot_buy": 25.38,
-     "spot_sell": 25.56,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "spot_buy": 25.34,
+     "spot_sell": 25.52,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "總額0.7%,最低NT$100",
       "notes": "",
@@ -5135,39 +5161,13 @@
      }
     },
     {
-     "bank": "安泰銀行",
-     "bank_url": "https://www.findrate.tw/bank/15/",
-     "cash_buy": null,
-     "cash_sell": null,
-     "spot_buy": 25.32,
-     "spot_sell": 25.52,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "非本行每筆NT100",
-      "notes": "非本行客戶費率;本行客戶請洽銀行",
-      "parsed": true,
-      "sell": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
      "bank": "合作金庫",
      "bank_url": "https://www.findrate.tw/bank/10/",
      "cash_buy": null,
      "cash_sell": null,
-     "spot_buy": 25.34,
-     "spot_sell": 25.52,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "spot_buy": 25.27,
+     "spot_sell": 25.57,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "每筆NT$100,有開戶免收",
       "notes": "有開戶免收",
@@ -5187,16 +5187,16 @@
      }
     },
     {
-     "bank": "玉山銀行",
-     "bank_url": "https://www.findrate.tw/bank/25/",
+     "bank": "安泰銀行",
+     "bank_url": "https://www.findrate.tw/bank/15/",
      "cash_buy": null,
      "cash_sell": null,
-     "spot_buy": 25.35,
-     "spot_sell": 25.51,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "spot_buy": 25.33,
+     "spot_sell": 25.53,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
-      "raw": "每筆NT$100 ATM免收",
-      "notes": "ATM免收",
+      "raw": "非本行每筆NT100",
+      "notes": "非本行客戶費率;本行客戶請洽銀行",
       "parsed": true,
       "sell": {
        "kind": "flat",
@@ -5217,9 +5217,9 @@
      "bank_url": "https://www.findrate.tw/bank/3/",
      "cash_buy": null,
      "cash_sell": null,
-     "spot_buy": 25.3309,
-     "spot_sell": 25.5109,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "spot_buy": 25.3393,
+     "spot_sell": 25.5193,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "總額0.6%",
       "notes": "",
@@ -5400,13 +5400,91 @@
      }
     },
     {
+     "bank": "渣打銀行",
+     "bank_url": "https://www.findrate.tw/bank/23/",
+     "cash_buy": 4.833,
+     "cash_sell": 5.035,
+     "spot_buy": 4.9098,
+     "spot_sell": 4.9582,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "每筆NT$500",
+      "notes": "",
+      "parsed": true,
+      "sell": {
+       "kind": "flat",
+       "flat_twd": 500.0,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "flat",
+       "flat_twd": 500.0,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
+     "bank": "第一銀行",
+     "bank_url": "https://www.findrate.tw/bank/26/",
+     "cash_buy": 4.835,
+     "cash_sell": 4.988,
+     "spot_buy": 4.908,
+     "spot_sell": 4.958,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "每筆NT$100,非本行每筆$200",
+      "notes": "非本行每筆200",
+      "parsed": true,
+      "sell": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
+     "bank": "元大銀行",
+     "bank_url": "https://www.findrate.tw/bank/4/",
+     "cash_buy": 4.807,
+     "cash_sell": 4.993,
+     "spot_buy": 4.907,
+     "spot_sell": 4.957,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "每筆NT$100",
+      "notes": "",
+      "parsed": true,
+      "sell": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
      "bank": "彰化銀行",
      "bank_url": "https://www.findrate.tw/bank/16/",
-     "cash_buy": 4.8308,
-     "cash_sell": 5.0308,
-     "spot_buy": 4.9088,
-     "spot_sell": 4.9528,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "cash_buy": 4.8343,
+     "cash_sell": 5.0343,
+     "spot_buy": 4.9123,
+     "spot_sell": 4.9563,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "結購外幣現鈔免收",
       "notes": "僅結購(買外幣)方向明示免收",
@@ -5428,11 +5506,11 @@
     {
      "bank": "兆豐銀行",
      "bank_url": "https://www.findrate.tw/bank/5/",
-     "cash_buy": 4.834,
-     "cash_sell": 4.996,
-     "spot_buy": 4.904,
-     "spot_sell": 4.954,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "cash_buy": 4.837,
+     "cash_sell": 4.999,
+     "spot_buy": 4.907,
+     "spot_sell": 4.957,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "免手續費",
       "notes": "",
@@ -5452,65 +5530,91 @@
      }
     },
     {
-     "bank": "第一銀行",
-     "bank_url": "https://www.findrate.tw/bank/26/",
-     "cash_buy": 4.833,
-     "cash_sell": 4.986,
-     "spot_buy": 4.906,
-     "spot_sell": 4.956,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "bank": "陽信銀行",
+     "bank_url": "https://www.findrate.tw/bank/36/",
+     "cash_buy": 4.814,
+     "cash_sell": 5.054,
+     "spot_buy": 4.899,
+     "spot_sell": 4.969,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
-      "raw": "每筆NT$100,非本行每筆$200",
-      "notes": "非本行每筆200",
-      "parsed": true,
-      "sell": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "渣打銀行",
-     "bank_url": "https://www.findrate.tw/bank/23/",
-     "cash_buy": 4.83,
-     "cash_sell": 5.032,
-     "spot_buy": 4.9068,
-     "spot_sell": 4.9552,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "每筆NT$500",
+      "raw": "每筆NT$100",
       "notes": "",
       "parsed": true,
       "sell": {
        "kind": "flat",
-       "flat_twd": 500.0,
+       "flat_twd": 100.0,
        "pct": null,
        "min_twd": null
       },
       "buy": {
        "kind": "flat",
-       "flat_twd": 500.0,
+       "flat_twd": 100.0,
        "pct": null,
        "min_twd": null
       }
      }
     },
     {
-     "bank": "元大銀行",
-     "bank_url": "https://www.findrate.tw/bank/4/",
-     "cash_buy": 4.806,
-     "cash_sell": 4.992,
-     "spot_buy": 4.906,
-     "spot_sell": 4.956,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "bank": "聯邦銀行",
+     "bank_url": "https://www.findrate.tw/bank/27/",
+     "cash_buy": 4.795,
+     "cash_sell": 5.005,
+     "spot_buy": 4.905,
+     "spot_sell": 4.965,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "台幣總額0.7%,最低NT$100",
+      "notes": "",
+      "parsed": true,
+      "sell": {
+       "kind": "percent",
+       "flat_twd": null,
+       "pct": 0.006999999999999999,
+       "min_twd": 100.0
+      },
+      "buy": {
+       "kind": "percent",
+       "flat_twd": null,
+       "pct": 0.006999999999999999,
+       "min_twd": 100.0
+      }
+     }
+    },
+    {
+     "bank": "永豐銀行",
+     "bank_url": "https://www.findrate.tw/bank/21/",
+     "cash_buy": 4.8276,
+     "cash_sell": 4.9938,
+     "spot_buy": 4.9096,
+     "spot_sell": 4.9638,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "每筆NT$100",
+      "notes": "",
+      "parsed": true,
+      "sell": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
+     "bank": "瑞興銀行",
+     "bank_url": "https://www.findrate.tw/bank/38/",
+     "cash_buy": 4.835,
+     "cash_sell": 5.035,
+     "spot_buy": 4.91,
+     "spot_sell": 4.96,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "每筆NT$100",
       "notes": "",
@@ -5536,7 +5640,7 @@
      "cash_sell": null,
      "spot_buy": 4.908,
      "spot_sell": 4.958,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "免手續費",
       "notes": "",
@@ -5556,39 +5660,65 @@
      }
     },
     {
-     "bank": "陽信銀行",
-     "bank_url": "https://www.findrate.tw/bank/36/",
-     "cash_buy": 4.813,
-     "cash_sell": 5.053,
-     "spot_buy": 4.898,
-     "spot_sell": 4.968,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "bank": "星展銀行",
+     "bank_url": "https://www.findrate.tw/bank/19/",
+     "cash_buy": 4.8318,
+     "cash_sell": 5.0335,
+     "spot_buy": 4.9015,
+     "spot_sell": 4.9638,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
-      "raw": "每筆NT$100",
+      "raw": "總額1%,最低NT$100",
       "notes": "",
       "parsed": true,
       "sell": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
+       "kind": "percent",
+       "flat_twd": null,
+       "pct": 0.01,
+       "min_twd": 100.0
       },
       "buy": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
+       "kind": "percent",
+       "flat_twd": null,
+       "pct": 0.01,
+       "min_twd": 100.0
+      }
+     }
+    },
+    {
+     "bank": "富邦銀行",
+     "bank_url": "https://www.findrate.tw/bank/8/",
+     "cash_buy": 4.7679,
+     "cash_sell": 4.9929,
+     "spot_buy": 4.9029,
+     "spot_sell": 4.9629,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "總額0.135%,最低NT$100（J卡8折優惠）",
+      "notes": "J卡8折優惠",
+      "parsed": true,
+      "sell": {
+       "kind": "percent",
+       "flat_twd": null,
+       "pct": 0.00135,
+       "min_twd": 100.0
+      },
+      "buy": {
+       "kind": "percent",
+       "flat_twd": null,
+       "pct": 0.00135,
+       "min_twd": 100.0
       }
      }
     },
     {
      "bank": "遠東商銀",
      "bank_url": "https://www.findrate.tw/bank/34/",
-     "cash_buy": 4.821,
-     "cash_sell": 5.039,
-     "spot_buy": 4.893,
-     "spot_sell": 4.968,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "cash_buy": 4.8233,
+     "cash_sell": 5.0413,
+     "spot_buy": 4.895,
+     "spot_sell": 4.97,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "總額1%,最低100",
       "notes": "",
@@ -5608,39 +5738,117 @@
      }
     },
     {
-     "bank": "聯邦銀行",
-     "bank_url": "https://www.findrate.tw/bank/27/",
-     "cash_buy": 4.791,
-     "cash_sell": 5.001,
-     "spot_buy": 4.901,
-     "spot_sell": 4.961,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "bank": "匯豐銀行",
+     "bank_url": "https://www.findrate.tw/bank/6/",
+     "cash_buy": 4.80915,
+     "cash_sell": 5.05901,
+     "spot_buy": 4.90915,
+     "spot_sell": 4.95901,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
-      "raw": "台幣總額0.7%,最低NT$100",
+      "raw": "台幣總額之0.5%",
       "notes": "",
       "parsed": true,
       "sell": {
        "kind": "percent",
        "flat_twd": null,
-       "pct": 0.006999999999999999,
-       "min_twd": 100.0
+       "pct": 0.005,
+       "min_twd": null
       },
       "buy": {
        "kind": "percent",
        "flat_twd": null,
-       "pct": 0.006999999999999999,
-       "min_twd": 100.0
+       "pct": 0.005,
+       "min_twd": null
       }
      }
     },
     {
-     "bank": "永豐銀行",
-     "bank_url": "https://www.findrate.tw/bank/21/",
-     "cash_buy": 4.8248,
-     "cash_sell": 4.9904,
-     "spot_buy": 4.9068,
-     "spot_sell": 4.9604,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "bank": "郵局",
+     "bank_url": "https://www.findrate.tw/bank/35/",
+     "cash_buy": 4.8346,
+     "cash_sell": 5.0066,
+     "spot_buy": 4.908,
+     "spot_sell": 4.958,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "免手續費",
+      "notes": "",
+      "parsed": true,
+      "sell": {
+       "kind": "flat",
+       "flat_twd": 0.0,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "flat",
+       "flat_twd": 0.0,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
+     "bank": "台新銀行",
+     "bank_url": "https://www.findrate.tw/bank/9/",
+     "cash_buy": 4.8402,
+     "cash_sell": 4.9702,
+     "spot_buy": 4.9092,
+     "spot_sell": 4.9552,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "有賬戶免手續費",
+      "notes": "",
+      "parsed": false,
+      "sell": {
+       "kind": "unknown",
+       "flat_twd": null,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "unknown",
+       "flat_twd": null,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
+     "bank": "土地銀行",
+     "bank_url": "https://www.findrate.tw/bank/12/",
+     "cash_buy": 4.834,
+     "cash_sell": 4.999,
+     "spot_buy": 4.903,
+     "spot_sell": 4.964,
+     "updated_at": "2026-12-23T22:12:00+08:00",
+     "fee": {
+      "raw": "免手續費",
+      "notes": "",
+      "parsed": true,
+      "sell": {
+       "kind": "flat",
+       "flat_twd": 0.0,
+       "pct": null,
+       "min_twd": null
+      },
+      "buy": {
+       "kind": "flat",
+       "flat_twd": 0.0,
+       "pct": null,
+       "min_twd": null
+      }
+     }
+    },
+    {
+     "bank": "新光銀行",
+     "bank_url": "https://www.findrate.tw/bank/17/",
+     "cash_buy": 4.814,
+     "cash_sell": 5.0,
+     "spot_buy": 4.909,
+     "spot_sell": 4.959,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "每筆NT$100",
       "notes": "",
@@ -5662,11 +5870,11 @@
     {
      "bank": "台中銀行",
      "bank_url": "https://www.findrate.tw/bank/7/",
-     "cash_buy": 4.811,
-     "cash_sell": 4.996,
-     "spot_buy": 4.906,
-     "spot_sell": 4.956,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "cash_buy": 4.814,
+     "cash_sell": 4.999,
+     "spot_buy": 4.908,
+     "spot_sell": 4.958,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "每筆NT$100",
       "notes": "",
@@ -5686,13 +5894,13 @@
      }
     },
     {
-     "bank": "瑞興銀行",
-     "bank_url": "https://www.findrate.tw/bank/38/",
-     "cash_buy": 4.8307,
-     "cash_sell": 5.0307,
-     "spot_buy": 4.9057,
-     "spot_sell": 4.9557,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "bank": "台新Richart",
+     "bank_url": "https://www.findrate.tw/bank/41/",
+     "cash_buy": null,
+     "cash_sell": null,
+     "spot_buy": 4.9132,
+     "spot_sell": 4.9512,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "每筆NT$100",
       "notes": "",
@@ -5707,110 +5915,6 @@
        "kind": "flat",
        "flat_twd": 100.0,
        "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "台新銀行",
-     "bank_url": "https://www.findrate.tw/bank/9/",
-     "cash_buy": 4.8387,
-     "cash_sell": 4.9687,
-     "spot_buy": 4.9077,
-     "spot_sell": 4.9537,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "有賬戶免手續費",
-      "notes": "",
-      "parsed": false,
-      "sell": {
-       "kind": "unknown",
-       "flat_twd": null,
-       "pct": null,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "unknown",
-       "flat_twd": null,
-       "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "高雄銀行",
-     "bank_url": "https://www.findrate.tw/bank/37/",
-     "cash_buy": 4.821,
-     "cash_sell": 5.001,
-     "spot_buy": 4.911,
-     "spot_sell": 4.951,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "每筆NT$100",
-      "notes": "",
-      "parsed": true,
-      "sell": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "郵局",
-     "bank_url": "https://www.findrate.tw/bank/35/",
-     "cash_buy": 4.8306,
-     "cash_sell": 5.0026,
-     "spot_buy": 4.904,
-     "spot_sell": 4.954,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "免手續費",
-      "notes": "",
-      "parsed": true,
-      "sell": {
-       "kind": "flat",
-       "flat_twd": 0.0,
-       "pct": null,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "flat",
-       "flat_twd": 0.0,
-       "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "匯豐銀行",
-     "bank_url": "https://www.findrate.tw/bank/6/",
-     "cash_buy": 4.80533,
-     "cash_sell": 5.05515,
-     "spot_buy": 4.90533,
-     "spot_sell": 4.95515,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "台幣總額之0.5%",
-      "notes": "",
-      "parsed": true,
-      "sell": {
-       "kind": "percent",
-       "flat_twd": null,
-       "pct": 0.005,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "percent",
-       "flat_twd": null,
-       "pct": 0.005,
        "min_twd": null
       }
      }
@@ -5818,11 +5922,11 @@
     {
      "bank": "板信銀行",
      "bank_url": "https://www.findrate.tw/bank/20/",
-     "cash_buy": 4.811,
-     "cash_sell": 5.001,
-     "spot_buy": 4.906,
-     "spot_sell": 4.956,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "cash_buy": 4.814,
+     "cash_sell": 5.004,
+     "spot_buy": 4.909,
+     "spot_sell": 4.959,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "台幣總額0.5%,最低NT$100",
       "notes": "",
@@ -5842,16 +5946,16 @@
      }
     },
     {
-     "bank": "新光銀行",
-     "bank_url": "https://www.findrate.tw/bank/17/",
-     "cash_buy": 4.811,
-     "cash_sell": 4.997,
-     "spot_buy": 4.906,
-     "spot_sell": 4.956,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "bank": "玉山銀行",
+     "bank_url": "https://www.findrate.tw/bank/25/",
+     "cash_buy": 4.862,
+     "cash_sell": 5.022,
+     "spot_buy": 4.908,
+     "spot_sell": 4.958,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
-      "raw": "每筆NT$100",
-      "notes": "",
+      "raw": "每筆NT$100 ATM免收",
+      "notes": "ATM免收",
       "parsed": true,
       "sell": {
        "kind": "flat",
@@ -5868,117 +5972,39 @@
      }
     },
     {
-     "bank": "土地銀行",
-     "bank_url": "https://www.findrate.tw/bank/12/",
-     "cash_buy": 4.83,
-     "cash_sell": 4.995,
-     "spot_buy": 4.905,
-     "spot_sell": 4.955,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "免手續費",
-      "notes": "",
-      "parsed": true,
-      "sell": {
-       "kind": "flat",
-       "flat_twd": 0.0,
-       "pct": null,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "flat",
-       "flat_twd": 0.0,
-       "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "富邦銀行",
-     "bank_url": "https://www.findrate.tw/bank/8/",
-     "cash_buy": 4.7712,
-     "cash_sell": 4.9862,
-     "spot_buy": 4.9062,
-     "spot_sell": 4.9562,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "總額0.135%,最低NT$100（J卡8折優惠）",
-      "notes": "J卡8折優惠",
-      "parsed": true,
-      "sell": {
-       "kind": "percent",
-       "flat_twd": null,
-       "pct": 0.00135,
-       "min_twd": 100.0
-      },
-      "buy": {
-       "kind": "percent",
-       "flat_twd": null,
-       "pct": 0.00135,
-       "min_twd": 100.0
-      }
-     }
-    },
-    {
-     "bank": "台新Richart",
-     "bank_url": "https://www.findrate.tw/bank/41/",
-     "cash_buy": null,
-     "cash_sell": null,
-     "spot_buy": 4.9117,
-     "spot_sell": 4.9497,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "每筆NT$100",
-      "notes": "",
-      "parsed": true,
-      "sell": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
-     "bank": "星展銀行",
-     "bank_url": "https://www.findrate.tw/bank/19/",
-     "cash_buy": 4.8378,
-     "cash_sell": 5.0237,
-     "spot_buy": 4.9076,
+     "bank": "高雄銀行",
+     "bank_url": "https://www.findrate.tw/bank/37/",
+     "cash_buy": 4.824,
+     "cash_sell": 5.004,
+     "spot_buy": 4.914,
      "spot_sell": 4.954,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
-      "raw": "總額1%,最低NT$100",
+      "raw": "每筆NT$100",
       "notes": "",
       "parsed": true,
       "sell": {
-       "kind": "percent",
-       "flat_twd": null,
-       "pct": 0.01,
-       "min_twd": 100.0
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
       },
       "buy": {
-       "kind": "percent",
-       "flat_twd": null,
-       "pct": 0.01,
-       "min_twd": 100.0
+       "kind": "flat",
+       "flat_twd": 100.0,
+       "pct": null,
+       "min_twd": null
       }
      }
     },
     {
      "bank": "臺灣企銀",
      "bank_url": "https://www.findrate.tw/bank/28/",
-     "cash_buy": 4.814,
-     "cash_sell": 5.02,
-     "spot_buy": 4.914,
-     "spot_sell": 4.96,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "cash_buy": 4.812,
+     "cash_sell": 5.018,
+     "spot_buy": 4.912,
+     "spot_sell": 4.958,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "總額0.7%,最低NT$100",
       "notes": "",
@@ -5998,39 +6024,13 @@
      }
     },
     {
-     "bank": "安泰銀行",
-     "bank_url": "https://www.findrate.tw/bank/15/",
-     "cash_buy": 4.8027,
-     "cash_sell": 4.9957,
-     "spot_buy": 4.9082,
-     "spot_sell": 4.9532,
-     "updated_at": "2026-12-23T14:28:00+08:00",
-     "fee": {
-      "raw": "非本行每筆NT100",
-      "notes": "非本行客戶費率;本行客戶請洽銀行",
-      "parsed": true,
-      "sell": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      },
-      "buy": {
-       "kind": "flat",
-       "flat_twd": 100.0,
-       "pct": null,
-       "min_twd": null
-      }
-     }
-    },
-    {
      "bank": "合作金庫",
      "bank_url": "https://www.findrate.tw/bank/10/",
-     "cash_buy": 4.8,
-     "cash_sell": 4.993,
-     "spot_buy": 4.903,
-     "spot_sell": 4.953,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "cash_buy": 4.786,
+     "cash_sell": 5.009,
+     "spot_buy": 4.889,
+     "spot_sell": 4.969,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "每筆NT$100,有開戶免收",
       "notes": "有開戶免收",
@@ -6050,16 +6050,16 @@
      }
     },
     {
-     "bank": "玉山銀行",
-     "bank_url": "https://www.findrate.tw/bank/25/",
-     "cash_buy": 4.862,
-     "cash_sell": 5.022,
-     "spot_buy": 4.908,
-     "spot_sell": 4.958,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "bank": "安泰銀行",
+     "bank_url": "https://www.findrate.tw/bank/15/",
+     "cash_buy": 4.8051,
+     "cash_sell": 4.9981,
+     "spot_buy": 4.9106,
+     "spot_sell": 4.9556,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
-      "raw": "每筆NT$100 ATM免收",
-      "notes": "ATM免收",
+      "raw": "非本行每筆NT100",
+      "notes": "非本行客戶費率;本行客戶請洽銀行",
       "parsed": true,
       "sell": {
        "kind": "flat",
@@ -6080,9 +6080,9 @@
      "bank_url": "https://www.findrate.tw/bank/39/",
      "cash_buy": 4.826,
      "cash_sell": 5.036,
-     "spot_buy": 4.911,
-     "spot_sell": 4.951,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "spot_buy": 4.905,
+     "spot_sell": 4.965,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "最低NT$100",
       "notes": "",
@@ -6104,11 +6104,11 @@
     {
      "bank": "京城銀行",
      "bank_url": "https://www.findrate.tw/bank/3/",
-     "cash_buy": 4.8304,
-     "cash_sell": 5.0304,
-     "spot_buy": 4.9054,
-     "spot_sell": 4.9554,
-     "updated_at": "2026-12-23T14:28:00+08:00",
+     "cash_buy": 4.8343,
+     "cash_sell": 5.0343,
+     "spot_buy": 4.9093,
+     "spot_sell": 4.9593,
+     "updated_at": "2026-12-23T22:12:00+08:00",
      "fee": {
       "raw": "總額0.6%",
       "notes": "",
@@ -6131,7 +6131,7 @@
   }
  },
  "metals": {
-  "usd_twd_ref": 33.1,
+  "usd_twd_ref": 33.104,
   "source": {
    "name": "gold-api.com（國際盤即時價）",
    "url": "https://www.gold-api.com/"
@@ -6140,30 +6140,30 @@
    {
     "symbol": "XAU",
     "name": "黃金",
-    "usd_per_oz": 3594.26,
-    "twd_per_gram": 3825.0,
-    "updated_at": "2026-12-23T06:49:07Z"
+    "usd_per_oz": 3589.9,
+    "twd_per_gram": 3820.8,
+    "updated_at": "2026-12-23T14:34:38Z"
    },
    {
     "symbol": "XAG",
     "name": "白銀",
-    "usd_per_oz": 40.95,
-    "twd_per_gram": 43.6,
-    "updated_at": "2026-12-23T06:49:07Z"
+    "usd_per_oz": 41.05,
+    "twd_per_gram": 43.7,
+    "updated_at": "2026-12-23T14:34:37Z"
    },
    {
     "symbol": "XPT",
     "name": "白金",
-    "usd_per_oz": 1310.35,
-    "twd_per_gram": 1394.5,
-    "updated_at": "2026-12-23T06:49:10Z"
+    "usd_per_oz": 1327.25,
+    "twd_per_gram": 1412.6,
+    "updated_at": "2026-12-23T14:34:11Z"
    },
    {
     "symbol": "XPD",
     "name": "鈀金",
-    "usd_per_oz": 894.75,
-    "twd_per_gram": 952.2,
-    "updated_at": "2026-12-23T06:49:09Z"
+    "usd_per_oz": 904.5,
+    "twd_per_gram": 962.7,
+    "updated_at": "2026-12-23T14:34:40Z"
    }
   ]
  },
